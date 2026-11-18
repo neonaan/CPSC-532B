@@ -37,7 +37,7 @@ columns:
 sampling:
   # For the first pilot, use one category and 10 products.
   # Set sample_size to 0 to keep every eligible product after filtering.
-  category: null
+  category: electronics
   sample_size: 10
   random_seed: 42
   require_amazon_url: true
@@ -45,10 +45,12 @@ sampling:
 
 page_collection:
   # Existing content / HTML files in the input CSV are preferred.
-  # If content is missing, the script can make one ordinary HTTP request to the page.
-  # It will not bypass access controls, CAPTCHAs, paywalls, or bot blocks.
+  # If content is missing, the script makes a respectful HTTP request after checking robots.txt.
+  # It retries once for timeouts/transient server errors and does not bypass access controls.
   fetch_missing_content: true
-  timeout_seconds: 15
+  timeout_seconds: 30
+  retry_attempts: 1
+  retry_backoff_seconds: 2.0
   pause_seconds: 1.0
   max_content_characters: 30000
   user_agent: "AcademicGEOStudyBot/1.0 (research; contact: add-project-contact-here)"
@@ -75,8 +77,9 @@ llm:
   # Add category-specific use cases here if necessary. Keep the use case constant within a category.
   category_use_cases:
     headphones: "commuting and everyday listening"
-    coffee machines: "making coffee at home"
+    computer mice: "everyday clicking and scrolling"
     wireless keyboards: "everyday work and typing"
+    electronics: "everyday small electronics"
   web_search:
     enabled: true
     # Exa has a published per-search price, making this easier to budget than provider-native search.

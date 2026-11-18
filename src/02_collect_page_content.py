@@ -15,22 +15,43 @@ from bs4 import BeautifulSoup
 from common import load_config, project_path, ensure_parent
 
 
-def html_to_text(html: str) -> str:
-    soup = BeautifulSoup(html or "", "html.parser")
+def html_to_text(html) -> str:
+    # Parse response bytes where possible so BeautifulSoup can detect the page's
+    # actual character encoding instead of relying on requests.Response.text.
+    soup = BeautifulSoup(html or b"", "html.parser")
     for node in soup(["script", "style", "noscript", "svg", "template"]):
         node.decompose()
     return re.sub(r"\s+", " ", soup.get_text(" ", strip=True)).strip()
 
 
-def looks_like_html(value: str) -> bool:
-    sample = (value or "")[:1000].lower()
+def looks_like_html(value) -> bool:
+    sample = value or b""
+    if isinstance(sample, bytes):
+        # HTML tags are ASCII, so this is enough to recognize markup without
+        # prematurely guessing the document's text encoding.
+        sample = sample[:1000].decode("ascii", errors="ignore").lower()
+    else:
+        sample = sample[:1000].lower()
     return "<html" in sample or "<!doctype html" in sample or "<body" in sample
 
 
+def simplify_amazon_url(url: str) -> str:
+    """Drop Amazon search/tracking parameters while preserving the original CSV URL."""
+    parsed = urlparse(url)
+    if "amazon." not in parsed.netloc.lower():
+        return url
+    match = re.search(r"/dp/([A-Z0-9]{10})(?:/|$)", parsed.path, flags=re.IGNORECASE)
+    if not match:
+        return url
+    return f"{parsed.scheme or 'https'}://{parsed.netloc}/dp/{match.group(1).upper()}"
+
+
 class RespectfulFetcher:
-    def __init__(self, user_agent: str, timeout: int):
+    def __init__(self, user_agent: str, timeout: int, retry_attempts: int = 1, retry_backoff: float = 2.0):
         self.user_agent = user_agent
         self.timeout = timeout
+        self.retry_attempts = max(0, retry_attempts)
+        self.retry_backoff = max(0.0, retry_backoff)
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": user_agent, "Accept": "text/html,application/xhtml+xml"})
         self.robots_cache: dict[str, tuple[str, RobotFileParser | None, int | None]] = {}
@@ -65,34 +86,66 @@ class RespectfulFetcher:
             return parser.can_fetch(self.user_agent, url), status_name, status_code
         return None, status_name, status_code
 
-    def fetch(self, url: str) -> tuple[str, str, str | None, int | None]:
+    def fetch(self, url: str) -> tuple[bytes, str, str | None, int | None]:
         allowed, robots_status, robots_http = self.robots_permission(url)
         if allowed is False:
-            return "", "skipped_robots_disallow", robots_status, robots_http
+            return b"", "skipped_robots_disallow", robots_status, robots_http
         if allowed is None:
-            return "", "skipped_robots_unknown_or_denied", robots_status, robots_http
-        try:
-            response = self.session.get(url, timeout=self.timeout, allow_redirects=True)
-            if response.status_code != 200:
-                return "", f"http_{response.status_code}", robots_status, robots_http
-            content_type = response.headers.get("Content-Type", "").lower()
-            if "html" not in content_type and "text/" not in content_type:
-                return "", f"non_html_content_type:{content_type[:80]}", robots_status, robots_http
-            return response.text, "fetched", robots_status, robots_http
-        except requests.RequestException as exc:
-            return "", f"request_error:{type(exc).__name__}", robots_status, robots_http
+            return b"", "skipped_robots_unknown_or_denied", robots_status, robots_http
+
+        for attempt in range(self.retry_attempts + 1):
+            try:
+                response = self.session.get(url, timeout=self.timeout, allow_redirects=True)
+                if response.status_code != 200:
+                    # Retry only transient server/rate-limit responses. Do not
+                    # repeatedly request permanent errors such as 403 or 404.
+                    if response.status_code in (429, 500, 502, 503, 504) and attempt < self.retry_attempts:
+                        delay = self.retry_backoff * (attempt + 1)
+                        print(f"[RETRY] HTTP {response.status_code} for {url}; retrying in {delay:g}s")
+                        time.sleep(delay)
+                        continue
+                    return b"", f"http_{response.status_code}", robots_status, robots_http
+
+                content_type = response.headers.get("Content-Type", "").lower()
+                body = response.content
+                # Some servers omit or mislabel Content-Type. Accept actual HTML
+                # based on its body, while continuing to reject binary responses.
+                if looks_like_html(body) or "html" in content_type or "text/" in content_type:
+                    return body, "fetched", robots_status, robots_http
+
+                preview = body[:180].decode("utf-8", errors="replace")
+                preview = re.sub(r"\s+", " ", preview).strip()
+                print(
+                    "[NON-HTML RESPONSE] "
+                    f"url={response.url} content_type={content_type or 'missing'} "
+                    f"bytes={len(body)} preview={preview!r}"
+                )
+                label = content_type[:80] if content_type else "missing"
+                return b"", f"non_html_content_type:{label}", robots_status, robots_http
+
+            except (requests.Timeout, requests.ConnectionError) as exc:
+                if attempt < self.retry_attempts:
+                    delay = self.retry_backoff * (attempt + 1)
+                    print(f"[RETRY] {type(exc).__name__} for {url}; retrying in {delay:g}s")
+                    time.sleep(delay)
+                    continue
+                return b"", f"request_error:{type(exc).__name__}", robots_status, robots_http
+            except requests.RequestException as exc:
+                return b"", f"request_error:{type(exc).__name__}", robots_status, robots_http
+
+        return b"", "request_error:retries_exhausted", robots_status, robots_http
 
 
-def read_local_html(value: str) -> str:
+def read_local_html(value: str) -> bytes:
     if not value:
-        return ""
+        return b""
     p = project_path(value)
     if not p.exists() or not p.is_file():
-        return ""
+        return b""
     try:
-        return p.read_text(encoding="utf-8", errors="replace")
+        return p.read_bytes()
     except OSError:
-        return ""
+        return b""
 
 
 def main() -> None:
@@ -112,11 +165,13 @@ def main() -> None:
     df = pd.read_csv(input_path, dtype=str, keep_default_na=False)
     settings = cfg.get("page_collection", {})
     fetch_missing = bool(settings.get("fetch_missing_content", False)) and not args.no_fetch
-    timeout = int(settings.get("timeout_seconds", 15))
+    timeout = int(settings.get("timeout_seconds", 30))
+    retry_attempts = int(settings.get("retry_attempts", 1))
+    retry_backoff = float(settings.get("retry_backoff_seconds", 2.0))
     pause = float(settings.get("pause_seconds", 1.0))
     max_chars = int(settings.get("max_content_characters", 30000))
     user_agent = settings.get("user_agent", "AcademicGEOStudyBot/1.0")
-    fetcher = RespectfulFetcher(user_agent, timeout)
+    fetcher = RespectfulFetcher(user_agent, timeout, retry_attempts, retry_backoff)
     html_dir = project_path(cfg["paths"].get("html_dir", "data/interim/html"))
     html_dir.mkdir(parents=True, exist_ok=True)
 
@@ -173,12 +228,17 @@ def main() -> None:
             if not url:
                 df.at[idx, status_col] = "missing_url"
                 continue
-            html, fetch_status, robots_status, robots_http = fetcher.fetch(url)
+            fetch_url = simplify_amazon_url(url) if source == "amazon" else url
+            if fetch_url != url:
+                print(f"[URL] Using simplified Amazon URL for fetching: {fetch_url}")
+            html, fetch_status, robots_status, robots_http = fetcher.fetch(fetch_url)
             df.at[idx, status_col] = fetch_status
             df.at[idx, robots_col] = f"{robots_status};http={robots_http}"
             if html:
                 saved_html = html_dir / f"{safe_product_id}_{source}.html"
-                saved_html.write_text(html, encoding="utf-8", errors="replace")
+                # Save the original response bytes; decoding happens during
+                # text extraction so characters are not corrupted by requests.
+                saved_html.write_bytes(html)
                 df.at[idx, html_col] = str(saved_html.relative_to(project_path(".")))
                 df.at[idx, content_col] = html_to_text(html)[:max_chars]
             time.sleep(pause)

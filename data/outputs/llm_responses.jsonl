@@ -1,0 +1,1 @@
+{"status": "error", "product_id": "PD6F193230BE5", "run_index": 2, "prompt_id": "3fa010c9bbdb", "model_requested": "openai/gpt-4.1-mini", "created_at_utc": "2026-11-18T07:38:13.833785+00:00", "error": "RuntimeError: OpenRouter HTTP 401: {\"error\":{\"message\":\"Missing Authentication header\",\"code\":401}}"}
