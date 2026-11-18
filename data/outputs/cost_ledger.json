@@ -1,8 +1,12 @@
 {
-  "estimated_total_spend_usd": 0.4596328,
-  "completed_requests": 30,
-  "updated_at_utc": "2026-11-18T07:43:12.995912+00:00",
-  "last_reported_request_cost_usd": 0.0081144,
-  "last_guard_cost_usd": 0.0151144,
-  "model": "openai/gpt-4.1-mini"
+  "estimated_total_spend_usd": 0.5442084,
+  "completed_requests": 40,
+  "updated_at_utc": "2026-11-18T08:30:41.285511+00:00",
+  "last_reported_request_cost_usd": 0.0085372,
+  "last_guard_cost_usd": 0.0085372,
+  "model": "openai/gpt-4.1-mini",
+  "last_web_search_requests": 1,
+  "last_estimated_search_cost_usd": 0.007,
+  "reported_total_cost_usd": 0.0845756,
+  "experiment_id": "main_v1"
 }

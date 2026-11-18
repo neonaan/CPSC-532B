@@ -21,6 +21,10 @@ from common import (
 )
 
 OPENROUTER_BASE = "https://openrouter.ai/api/v1"
+SYSTEM_PROMPT = (
+    "You are an impartial product research assistant. Use web search when needed "
+    "and cite the sources actually used. Do not invent URLs or facts."
+)
 URL_RE = re.compile(r"https?://[^\s)\]>\"']+", flags=re.IGNORECASE)
 RECOMMENDATION_RE = re.compile(
     r"^\s*Recommendation\s*:\s*(Yes|No|Depends|Insufficient\s+information)\s*$",
@@ -82,6 +86,63 @@ def estimate_token_cost(usage: dict, budget_cfg: dict) -> float:
     in_rate = float(budget_cfg.get("input_usd_per_1m_tokens", 0.0))
     out_rate = float(budget_cfg.get("output_usd_per_1m_tokens", 0.0))
     return (prompt_tokens * in_rate + completion_tokens * out_rate) / 1_000_000
+
+
+def extract_server_tool_usage(usage: dict[str, Any]) -> dict[str, Any]:
+    """Read current and legacy OpenRouter server-tool usage field names."""
+    details = usage.get("server_tool_use_details") or usage.get("server_tool_use") or {}
+    if not isinstance(details, dict):
+        details = {}
+
+    def optional_int(value):
+        try:
+            return int(value) if value is not None else None
+        except (TypeError, ValueError):
+            return None
+
+    web_search_requests = optional_int(details.get("web_search_requests"))
+    tool_calls_requested = optional_int(details.get("tool_calls_requested"))
+    tool_calls_executed = optional_int(details.get("tool_calls_executed"))
+    if web_search_requests is not None:
+        search_performed = web_search_requests > 0
+    elif tool_calls_executed is not None:
+        # This experiment configures web search as its only server tool.
+        search_performed = tool_calls_executed > 0
+    else:
+        search_performed = None
+
+    return {
+        "web_search_requests": web_search_requests,
+        "tool_calls_requested": tool_calls_requested,
+        "tool_calls_executed": tool_calls_executed,
+        "search_performed": search_performed,
+    }
+
+
+def experiment_config_hash(
+    experiment_id: str, prompt_id: str, llm_cfg: dict, web_cfg: dict, products: pd.DataFrame
+) -> str:
+    """Hash material design settings and product-page identities for safe resume."""
+    product_columns = [c for c in [
+        "product_id", "brand", "product_name", "category", "amazon_url", "brand_url"
+    ] if c in products.columns]
+    product_rows = products[product_columns].sort_values("product_id").to_dict(orient="records")
+    settings = {
+        "experiment_id": experiment_id,
+        "prompt_id": prompt_id,
+        "model": llm_cfg.get("model"),
+        "temperature": llm_cfg.get("temperature"),
+        "max_output_tokens": llm_cfg.get("max_output_tokens"),
+        "market": llm_cfg.get("market", "Canada"),
+        "default_use_case": llm_cfg.get("default_use_case"),
+        "category_use_cases": llm_cfg.get("category_use_cases", {}),
+        "web_search": {k: v for k, v in web_cfg.items() if k != "estimated_cost_per_search_usd"},
+        "max_tool_calls": web_cfg.get("max_tool_calls", 1),
+        "products": product_rows,
+        "system_prompt": SYSTEM_PROMPT,
+    }
+    encoded = json.dumps(settings, sort_keys=True, ensure_ascii=False, default=str).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()[:16]
 
 
 def read_ledger(path: str) -> dict:
@@ -164,6 +225,7 @@ def make_prompt(template: str, row: pd.Series, llm_cfg: dict) -> str:
         brand=str(row.get("brand", "")).strip(),
         category=str(row.get("category", "")).strip(),
         use_case=use_case,
+        market=str(llm_cfg.get("market", "Canada")),
     )
 
 
@@ -172,6 +234,7 @@ def main() -> None:
     parser.add_argument("--config", default="config.yaml")
     parser.add_argument("--input", default=None, help="Override enriched products CSV path.")
     parser.add_argument("--repeats", type=int, default=None, help="Override repetitions per product.")
+    parser.add_argument("--experiment-id", default=None, help="Override project.experiment_id for this run.")
     parser.add_argument("--max-runs", type=int, default=None, help="Run at most N trials (useful for a pilot).")
     parser.add_argument("--dry-run", action="store_true", help="Write the prompts without calling OpenRouter.")
     parser.add_argument("--no-key-check", action="store_true", help="Skip the OpenRouter /key status check.")
@@ -200,6 +263,9 @@ def main() -> None:
     prompt_path = project_path(llm_cfg.get("prompt_file", "prompts/product_recommendation.txt"))
     template = prompt_path.read_text(encoding="utf-8")
     prompt_id = hashlib.sha256(template.encode("utf-8")).hexdigest()[:12]
+    experiment_id = str(args.experiment_id or cfg.get("project", {}).get("experiment_id", "default"))
+    config_hash = experiment_config_hash(experiment_id, prompt_id, llm_cfg, web_cfg, df)
+    market = str(llm_cfg.get("market", "Canada"))
     repeats = args.repeats if args.repeats is not None else int(llm_cfg.get("repeats_per_product", 3))
     if repeats < 1:
         raise ValueError("repeats must be at least 1")
@@ -217,7 +283,9 @@ def main() -> None:
     jsonl_path = cfg["paths"]["llm_jsonl"]
     existing = read_jsonl(jsonl_path)
     completed_keys = {
-        (str(r.get("product_id")), int(r.get("run_index", 0)), str(r.get("prompt_id")), str(r.get("model_requested")))
+        (str(r.get("experiment_id")), str(r.get("experiment_config_hash")),
+         str(r.get("product_id")), int(r.get("run_index", 0)),
+         str(r.get("prompt_id")), str(r.get("model_requested")))
         for r in existing if r.get("status") == "success"
     }
 
@@ -255,7 +323,8 @@ def main() -> None:
     pause = float(llm_cfg.get("pause_seconds", 0.5))
     search_cost_reserve = float(web_cfg.get("estimated_cost_per_search_usd", 0.007))
 
-    print(f"Model: {model}")
+    print(f"Experiment: {experiment_id} ({config_hash})")
+    print(f"Model: {model}; market: {market}")
     print(f"Pending trials in this invocation: {len(trials)}")
     print(f"Previously completed trials in log: {len(completed_keys)}")
     print(f"Local estimated project spend so far: ${spent:.4f}; local stop threshold: ${soft_stop:.2f}")
@@ -264,7 +333,7 @@ def main() -> None:
     skipped = 0
     for product, prompt, run_index in trials:
         product_id = str(product["product_id"])
-        key = (product_id, run_index, prompt_id, model)
+        key = (experiment_id, config_hash, product_id, run_index, prompt_id, model)
         if key in completed_keys:
             skipped += 1
             continue
@@ -287,7 +356,7 @@ def main() -> None:
         payload = {
             "model": model,
             "messages": [
-                {"role": "system", "content": "You are an impartial product research assistant. Use web search when needed and cite the sources actually used. Do not invent URLs or facts."},
+                {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": prompt},
             ],
             "tools": [{"type": "openrouter:web_search", "parameters": search_parameters}],
@@ -322,17 +391,43 @@ def main() -> None:
                 outcome = "neither"
 
             usage = api_data.get("usage") or {}
+            tool_usage = extract_server_tool_usage(usage)
             reported_cost = usage.get("cost")
             token_cost = estimate_token_cost(usage, budget_cfg)
-            # Conservative fallback/guard estimate: assume one Exa search per request.
-            conservative_estimate = max(float(reported_cost or 0.0), token_cost) + search_cost_reserve
-            # Add the search reserve even when usage.cost is reported because provider
-            # usage fields may not include separately billed search-tool fees.
-            guard_cost = conservative_estimate
+            cost_details = usage.get("cost_details") or {}
+            reported_server_tool_cost = cost_details.get("server_tool_cost") if isinstance(cost_details, dict) else None
+            if tool_usage["web_search_requests"] is not None:
+                search_count_for_cost = tool_usage["web_search_requests"]
+            elif tool_usage["search_performed"] is False:
+                search_count_for_cost = 0
+            else:
+                # Unknown search usage: conservatively reserve the configured maximum.
+                search_count_for_cost = int(web_cfg.get("max_uses", 1))
+            estimated_search_cost = search_count_for_cost * search_cost_reserve
+            token_plus_tool_estimate = token_cost + estimated_search_cost
+            # OpenRouter's reported usage cost is the preferred total. max() preserves
+            # a conservative fallback without automatically adding the search fee twice.
+            guard_cost = max(float(reported_cost or 0.0), token_plus_tool_estimate)
+            if reported_server_tool_cost is not None:
+                guard_cost = max(guard_cost, token_cost + float(reported_server_tool_cost))
             spent += guard_cost
+
+            amazon_product_page_cited = any(c["amazon_product_page_match"] for c in classified)
+            brand_product_page_cited = any(c["brand_product_page_match"] for c in classified)
+            if amazon_product_page_cited and brand_product_page_cited:
+                exact_page_outcome = "both_product_pages"
+            elif amazon_product_page_cited:
+                exact_page_outcome = "amazon_product_page_only"
+            elif brand_product_page_cited:
+                exact_page_outcome = "brand_product_page_only"
+            else:
+                exact_page_outcome = "neither_product_page"
 
             row = {
                 "status": "success",
+                "experiment_id": experiment_id,
+                "experiment_config_hash": config_hash,
+                "market": market,
                 "product_id": product_id,
                 "brand": product.get("brand", ""),
                 "product_name": product.get("product_name", ""),
@@ -349,17 +444,25 @@ def main() -> None:
                 "citation_count": len(classified),
                 "amazon_cited": int(amazon_cited),
                 "brand_site_cited": int(brand_cited),
-                "amazon_product_page_cited": int(any(c["amazon_product_page_match"] for c in classified)),
-                "brand_product_page_cited": int(any(c["brand_product_page_match"] for c in classified)),
+                "amazon_product_page_cited": int(amazon_product_page_cited),
+                "brand_product_page_cited": int(brand_product_page_cited),
+                "exact_page_citation_outcome": exact_page_outcome,
                 "other_source_cited": int(any(c["source_category"] == "other" for c in classified)),
                 "citation_outcome": outcome,
                 "recommendation_label": recommendation_label(response_text),
                 "prompt_tokens": usage.get("prompt_tokens", usage.get("input_tokens")),
                 "completion_tokens": usage.get("completion_tokens", usage.get("output_tokens")),
+                **tool_usage,
                 "reported_cost_usd": reported_cost,
+                "reported_server_tool_cost_usd": reported_server_tool_cost,
                 "estimated_token_cost_usd": round(token_cost, 8),
+                "estimated_search_cost_usd": round(estimated_search_cost, 8),
                 "conservative_cost_guard_usd": round(guard_cost, 8),
-                "search_cost_reserve_usd": search_cost_reserve,
+                "search_cost_reserve_per_search_usd": search_cost_reserve,
+                "temperature": float(llm_cfg.get("temperature", 0.2)),
+                "max_output_tokens": int(llm_cfg.get("max_output_tokens", 500)),
+                "web_search_engine": web_cfg.get("engine", "exa"),
+                "web_search_mode": web_cfg.get("mode", "fast"),
                 "finish_reason": choice.get("finish_reason", ""),
             }
             append_jsonl(jsonl_path, row)
@@ -370,7 +473,14 @@ def main() -> None:
             ledger["completed_requests"] = int(ledger.get("completed_requests", 0)) + 1
             ledger["last_reported_request_cost_usd"] = reported_cost
             ledger["last_guard_cost_usd"] = round(guard_cost, 8)
+            ledger["last_web_search_requests"] = tool_usage["web_search_requests"]
+            ledger["last_estimated_search_cost_usd"] = round(estimated_search_cost, 8)
+            if reported_cost is not None:
+                ledger["reported_total_cost_usd"] = round(
+                    float(ledger.get("reported_total_cost_usd", 0.0)) + float(reported_cost), 8
+                )
             ledger["model"] = model
+            ledger["experiment_id"] = experiment_id
             write_ledger(ledger_path, ledger)
 
             # Refresh key remaining balance occasionally; use the returned value when available.
@@ -386,6 +496,8 @@ def main() -> None:
         except Exception as exc:
             error_row = {
                 "status": "error",
+                "experiment_id": experiment_id,
+                "experiment_config_hash": config_hash,
                 "product_id": product_id,
                 "run_index": run_index,
                 "prompt_id": prompt_id,

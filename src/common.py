@@ -75,9 +75,10 @@ def normalized_url(url: str) -> str:
         p = urlparse(url.strip())
         host = normalized_host(url)
         # Remove common tracking parameters but preserve product-identifying query values.
-        tracking_prefixes = ("utm_", "ref", "tag", "fbclid", "gclid", "psc")
+        tracking_prefixes = ("utm_", "ref", "tag", "fbclid", "gclid", "psc", "_")
+        tracking_keys = {"sp", "searchclick"}
         query = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
-                 if not k.lower().startswith(tracking_prefixes)]
+                 if not k.lower().startswith(tracking_prefixes) and k.lower() not in tracking_keys]
         path = re.sub(r"/{2,}", "/", p.path or "/").rstrip("/") or "/"
         return urlunparse((p.scheme.lower() or "https", host, path, "", urlencode(query), ""))
     except Exception:

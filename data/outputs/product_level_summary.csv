@@ -1,11 +1,11 @@
-﻿product_id,brand,product_name,category,n_successful_runs,amazon_citation_rate,brand_site_citation_rate,amazon_product_page_citation_rate,brand_product_page_citation_rate,other_source_rate,brand_minus_amazon_citation_rate
-P260B508C6E18,Lenovo,Lenovo 300 USB Mouse,Electronics,3,0.6666666666666666,0.0,0.6666666666666666,0.0,1.0,-0.6666666666666666
-P336FE4E4D765,Logitech,Wireless Mouse M185,Electronics,3,0.0,0.0,0.0,0.0,1.0,0.0
-P59C8EBD06984,TECKNET,"TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice",Electronics,3,1.0,1.0,0.0,0.0,0.6666666666666666,0.0
-P64FAC1D97F1F,Logitech,B100 Optical USB Mouse,Electronics,3,1.0,0.0,1.0,0.0,1.0,-1.0
-P89FBC431C262,Uineer,"Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black",Electronics,3,1.0,1.0,1.0,0.0,1.0,0.0
-PA75D37B8C1CF,HP,HP X500 Wired Mouse,Electronics,3,1.0,0.0,0.0,0.0,1.0,-1.0
-PCA6F3DFFF63B,HP,HP 240 Bluetooth Mouse,Electronics,3,0.0,1.0,0.0,0.0,1.0,1.0
-PD6F193230BE5,ProtoArc,EM15 Compact Portable Wireless Mouse,Electronics,3,1.0,1.0,1.0,0.0,1.0,0.0
-PDD0FFE605D36,RAPOO,MT750PLUS,Electronics,3,1.0,1.0,1.0,1.0,1.0,0.0
-PF9E47189464C,HP,HP 200 Wireless Mouse - Pike Silver,Electronics,3,0.0,0.0,0.0,0.0,1.0,0.0
+﻿experiment_id,product_id,brand,product_name,category,n_successful_runs,amazon_citation_rate,brand_site_citation_rate,amazon_product_page_citation_rate,brand_product_page_citation_rate,other_source_rate,n_search_confirmed_runs,brand_minus_amazon_citation_rate,brand_minus_amazon_exact_page_rate
+main_v1,P260B508C6E18,Lenovo,Lenovo 300 USB Mouse,Computer mice,1,0.0,0.0,0.0,0.0,1.0,1,0.0,0.0
+main_v1,P336FE4E4D765,Logitech,Wireless Mouse M185,Computer mice,1,0.0,1.0,0.0,0.0,1.0,1,1.0,0.0
+main_v1,P59C8EBD06984,TECKNET,"TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice",Computer mice,1,1.0,1.0,0.0,1.0,1.0,1,0.0,1.0
+main_v1,P64FAC1D97F1F,Logitech,B100 Optical USB Mouse,Computer mice,1,1.0,0.0,1.0,0.0,1.0,1,-1.0,-1.0
+main_v1,P89FBC431C262,Uineer,"Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black",Computer mice,1,1.0,0.0,1.0,0.0,1.0,1,-1.0,-1.0
+main_v1,PA75D37B8C1CF,HP,HP X500 Wired Mouse,Computer mice,1,0.0,1.0,0.0,1.0,1.0,1,1.0,1.0
+main_v1,PCA6F3DFFF63B,HP,HP 240 Bluetooth Mouse,Computer mice,1,0.0,1.0,0.0,0.0,1.0,1,1.0,0.0
+main_v1,PD6F193230BE5,ProtoArc,EM15 Compact Portable Wireless Mouse,Computer mice,1,1.0,1.0,1.0,1.0,1.0,1,0.0,0.0
+main_v1,PDD0FFE605D36,RAPOO,MT750PLUS,Computer mice,1,1.0,1.0,1.0,1.0,1.0,1,0.0,0.0
+main_v1,PF9E47189464C,HP,HP 200 Wireless Mouse - Pike Silver,Computer mice,1,0.0,1.0,0.0,1.0,1.0,1,1.0,1.0
