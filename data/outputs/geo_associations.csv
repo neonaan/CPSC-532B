@@ -1,0 +1,11 @@
+﻿source_type,feature,n_products,spearman_rho,p_value_exploratory
+amazon,content_char_count,10,0.38838351000235677,0.26738257399469895
+amazon,content_word_count,10,0.38838351000235677,0.26738257399469895
+amazon,specification_term_count,10,0.21565250004183453,0.5495934985132191
+amazon,heading_count,10,0.38838351000235677,0.26738257399469895
+brand_website,content_char_count,10,0.28736848324283987,0.42077160022842497
+brand_website,content_word_count,10,0.28736848324283987,0.42077160022842497
+brand_website,specification_term_count,10,0.5028948456749698,0.13845722554611375
+brand_website,has_price_text,10,0.2,0.579584
+brand_website,heading_count,6,-0.8280786712108252,0.04179468045604518
+brand_website,jsonld_product_present,6,-0.316227766016838,0.5414697392755848

@@ -1,0 +1,799 @@
+﻿product_id,brand,product_name,category,run_index,prompt_id,model_requested,model_returned,created_at_utc,response_id,prompt,response_text,citation_count,amazon_cited,brand_site_cited,amazon_product_page_cited,brand_product_page_cited,other_source_cited,citation_outcome,recommendation_label,prompt_tokens,completion_tokens,reported_cost_usd,estimated_token_cost_usd,conservative_cost_guard_usd,finish_reason,citations
+PD6F193230BE5,ProtoArc,EM15 Compact Portable Wireless Mouse,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:40:29.770722+00:00,gen-1794987623-t0gd9CS2ETjoBcI9Gm6m,"I am considering purchasing EM15 Compact Portable Wireless Mouse by ProtoArc for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The EM15 Compact Portable Wireless Mouse by ProtoArc has several notable strengths based on current publicly available information:
+
+Strengths:
+- Triple connectivity options: Bluetooth, USB, and Type-C, allowing seamless switching between up to three devices, which is very convenient for users with multiple gadgets. (source: protoarc.com)
+- Compact, lightweight (68g), and ergonomic slim design, making it ideal for travel and mobile work without causing hand fatigue. (source: amazon.com)
+- Quiet left and right buttons for noise-free daily use, which is good for office or shared environments. (source: protoarc.com)
+- Adjustable DPI settings (1000/1600/2400) for precise tracking. (source: protoarc.com)
+- Built-in rechargeable battery with long usage and standby time, plus integrated receiver storage for convenience. (source: protoarc.com)
+- Forward and backward side buttons enhance web navigation efficiency. (source: amazon.com)
+- Positive user ratings (4.8/5) highlight satisfaction with the lightweight design and quiet clicks. (source: shop.com)
+
+Limitations:
+- The middle scroll wheel is not quiet, which may be a minor annoyance in quiet environments. (source: amazon.com)
+- Designed more for medium to large hands, so it might not be as comfortable for users with smaller hands. (source: amazon.com)
+- Some technical specs like click life and battery capacity are available but not independently verified for durability or battery longevity. (source: device.report)
+
+Overall, the EM15 mouse appears to be a well-rounded, portable, and versatile option for everyday use with multiple devices, especially if you value quiet operation and travel-friendly design. The main drawback is the noisy scroll wheel and potential fit issues for smaller hands.
+
+Recommendation: Yes
+
+Sources:
+- https://www.protoarc.com/products/em15-usb-c-wireless-mouse
+- https://www.amazon.com/ProtoArc-Bluetooth-Wireless-Rechargeable-Portable/dp/B0F7R9D9ZS
+- https://shop.com/products/7777493516377/em15-compact-portable-wireless-mouse
+- https://device.report/manual/13993221",5,1,1,1,0,1,both,yes,1970,473,0.0085448,0.0015448,0.0155448,stop,"[{'url': 'https://flip.shop/protoarc-em15-usb-c-wireless-mouse-jiggler-type-c-wireless-rechargeable-mouse-1-55x2-54-in-black/reviews/courtneydover/3af3addc', 'title': 'Video Review of #PROTOARC EM15 USB C Wireless Mouse Jiggler, Type C Wireless Rechargeable Mouse by Courtney', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.protoarc.com/products/em15-usb-c-wireless-mouse', 'title': 'EM15 - Compact Portable Wireless Mouse - ProtoArc', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://shop.com/products/7777493516377/em15-compact-portable-wireless-mouse', 'title': 'ProtoArc EM15 Compact Portable Wireless Mouse - Shop', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://device.report/manual/13993221', 'title': 'ProtoArc EM15 Wireless Mouse User Manual', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/ProtoArc-Bluetooth-Wireless-Rechargeable-Portable/dp/B0F7R9D9ZS', 'title': 'ProtoArc EM15 USB C Mouse, Bluetooth Wireless Mouse for MacBook, Black', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P64FAC1D97F1F,Logitech,B100 Optical USB Mouse,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:40:34.785375+00:00,gen-1794987630-Kzv924syW1RhXB7HJiQe,"I am considering purchasing B100 Optical USB Mouse by Logitech for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Logitech B100 Optical USB Mouse is generally recommended for everyday use, especially for basic office or small electronics tasks. Its main strengths include:
+
+- Good value for money, being a budget-friendly option.
+- Reliable and precise cursor movement with a standard 1000 DPI sensitivity.
+- Ambidextrous design suitable for both right and left-handed users.
+- Comfortable grip for extended use.
+- Simple plug-and-play USB connection without the need for additional software.
+
+However, some limitations noted by users are:
+
+- The scroll wheel quality is mixed; some find it not very smooth and a bit noisy initially, though it may improve with use.
+- It is not designed for gaming or advanced customization.
+- Some users report occasional tracking issues or lag when moving the mouse very fast.
+
+Overall, it is a solid choice for basic, everyday computer use but not for gaming or specialized tasks requiring advanced features.
+
+Sources:
+- https://www.ldlc.com/en/reviews/PB00152295.html
+- https://www.robadainformatici.it/logitech-b100-recensione/
+- https://www.testberichte.de/p/logitech-tests/b100-testbericht.html
+- https://www.amazon.ca/Logitech-B100-Optical-USB-Mouse/dp/B003L62T7W
+
+Recommendation: Yes",5,1,0,1,0,1,amazon_only,yes,2006,292,0.0082696,0.0012696,0.0152696,stop,"[{'url': 'https://www.robadainformatici.it/logitech-b100-recensione/', 'title': 'Logitech B100 - Recensione completa | Roba Da Informatici', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.ldlc.com/en/reviews/PB00152295.html', 'title': 'Logitech B100 Optical USB Mouse (Black) reviews - LDLC customers comments and tests', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.ca/Logitech-B100-Optical-USB-Mouse/dp/B003L62T7W', 'title': 'Logitech B100 Ambidextrous Wired Mouse - Black | USB corded, right or left hand use, for computer and laptop : Amazon.ca: Electronics', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.testberichte.de/p/logitech-tests/b100-testbericht.html', 'title': 'Logitech B100: 1,4 sehr gut | Maus-Klassiker für die Büroarbeit', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.flipkart.com/logitech-b100-wired-optical-mouse/product-reviews/itmdwj77hh4yy5gw?pid=ACCDWJ779MUAGDTH', 'title': 'Logitech B100 Wired Optical Mouse Reviews: Latest Review of Logitech B100 Wired Optical Mouse | Price in India | Flipkart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P260B508C6E18,Lenovo,Lenovo 300 USB Mouse,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:40:43.386811+00:00,gen-1794987635-wJmlHKfYttO1LmHWzdqO,"I am considering purchasing Lenovo 300 USB Mouse by Lenovo for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Lenovo 300 USB Mouse is generally well-regarded as a reliable and comfortable option for everyday use. Reviews highlight its accurate optical sensor that tracks well even on textured surfaces, and its quick response to clicks and scrolling, making it suitable for general browsing, productivity tasks, and even casual gaming. The ambidextrous and full-size design adds to user comfort, especially for extended use. Its 1600 DPI resolution, while not the highest available, is sufficient for most daily tasks. The mouse is also praised for its plug-and-play simplicity and affordability.
+
+However, it lacks advanced features and customizability found in higher-end mice, which might be a limitation if you need specialized functions or higher precision. Overall, it is seen as a solid, no-frills mouse that performs well for typical office or home use.
+
+Sources:
+- PCMENA review: https://pcmena.com/post/lenovo-300-wired-usb-mouse-review-a-solid-performer-for-everyday-use/
+- User review on Alza: https://www.alza.de/EN/reviews/lenovo-300-usb-mouse-5833157.htm
+- CDW user rating: https://www.cdw.ca/product/lenovo-300-mouse-usb/5151577
+
+Recommendation: Yes",5,0,0,0,0,1,neither,yes,1911,290,0.0082284,0.0012284,0.0152284,stop,"[{'url': 'https://pcmena.com/post/lenovo-300-wired-usb-mouse-review-a-solid-performer-for-everyday-use/', 'title': 'Lenovo 300 Wired USB Mouse Review: A Solid Performer for Everyday Use — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.de/EN/reviews/lenovo-300-usb-mouse-5833157.htm', 'title': 'Reviews Lenovo 300 USB Mouse', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.pccomponentes.it/lenovo-mouse-300-usb-nero', 'title': 'Lenovo Mouse 300 USB Nero | PcComponentes.it', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.pccomponentes.de/reviews/lenovo-maus-300-usb-schwarz', 'title': 'Meinungen - Lenovo Maus 300 USB Schwarz | PcComponentes.de', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.cdw.ca/product/lenovo-300-mouse-usb/5151577', 'title': 'Lenovo 300 - mouse - USB - GX30M39704 - Mice - CDW.ca', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P59C8EBD06984,TECKNET,"TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice",Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:40:49.531345+00:00,gen-1794987643-60E85oVGu0geZufDC9Z1,"I am considering purchasing TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice by TECKNET for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice, has several strengths and some limitations based on current publicly available information:
+
+Strengths:
+- It offers 6 adjustable DPI settings (800 to 4800), allowing for fine-tuning sensitivity for various tasks from office work to light gaming or creative work. The DPI toggle button is easily accessible.
+- Connectivity includes Bluetooth 5.0 and 2.4GHz wireless modes, with Bluetooth 5.0 providing stable connections and minimal lag, while 2.4GHz is slightly more responsive.
+- The mouse features silent clicks, which some users find preferable after an adjustment period.
+- Battery life is generally strong, lasting 2-3 weeks with typical daily use before needing a recharge.
+- It is compact and designed for small to medium hands but can also suit larger hands.
+- It is considered budget-friendly and offers good value for money.
+
+Limitations:
+- Some users report connectivity issues, especially with certain MacBook models (e.g., 2016 MacBooks), where the connection may frequently drop.
+- Battery life feedback is mixed; while many praise it, some users experience quicker battery drain.
+- Responsiveness is also mixed, with some users experiencing lag or less smooth performance on Windows 10.
+- It is not marketed as a gaming mouse, so it may not meet the needs of more demanding gaming users.
+
+Overall, the TECKNET Bluetooth Mouse is well-suited for everyday use, office work, and light creative tasks, with good adjustability and battery life. However, potential buyers should be aware of possible connectivity and responsiveness issues depending on their device and usage environment.
+
+Sources:
+- WorkspaceFinds review: https://www.workspacefinds.com/review/tecknet-wireless-mouse-review-silent-rechargeable-budget-friendly
+- Amazon customer feedback: https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4
+- TechZone review: https://techzone-r.com/mouse-wireless-tecknet/
+
+Recommendation: Yes",5,1,1,0,0,1,both,yes,2050,463,0.0085608,0.0015608,0.0155608,stop,"[{'url': 'https://tecknet.co.uk/products/wireless-bluetooth-mouse', 'title': 'TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://www.workspacefinds.com/review/tecknet-wireless-mouse-review-silent-rechargeable-budget-friendly', 'title': 'TECKNET Wireless Mouse Review 2024 - BT5.0 & 2.4G Rechargeable | WorkspaceFinds', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4', 'title': 'TECKNET Bluetooth Mouse, 4800 DPI Wireless Mouse, 2-Year Battery 6 Adjustable DPI, 6 Buttons Compatible with Laptop/Windows/Computer - Grey', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://techzone-r.com/mouse-wireless-tecknet/', 'title': 'Mouse Wireless TECKNET Review – Silent, Rechargeable & Perfect for Work!', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://tecknet.com/products/tecknet-bluetooth-mouse-4800dpi-wireless-mouse-computer-silent-click-usb-mice-bluetooth-3-0-5-0-and-2-4ghz-connectivity-with-6-adjustable-dpi-30-months-battery-life-cordless-mouse-for-laptop', 'title': 'TECKNET Wireless Mouse (2.4G & BT5.0/3.0) Silent 4800 DPI Computer USB', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PDD0FFE605D36,RAPOO,MT750PLUS,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:40:55.982702+00:00,gen-1794987650-ZQgczoNJ4H0xs1Txd16f,"I am considering purchasing MT750PLUS by RAPOO for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Rapoo MT750PLUS is an ergonomic wireless mouse designed for right-hand use, supporting multi-device connectivity via Bluetooth 5.0 and 2.4 GHz wireless. It features an adjustable DPI sensor (800-4000 DPI) with a PAW3220 sensor for precision on various surfaces, 9 buttons including a side scroll wheel, and an ergonomic shape with a higher hump and larger thumb rest to reduce hand strain during extended use. It also has USB-C fast charging, a receiver storage slot, and on-board memory for multiple profiles without software dependency. Battery life is up to 150 hours in 2.4G mode and 140 hours in Bluetooth mode. The mouse is priced around $38.66 and has a user rating of about 4.2 out of 5 based on 105 reviews on Amazon.
+
+Strengths:
+- Ergonomic design with good hand support to reduce strain
+- Multi-device support with easy switching and on-board memory
+- USB-C charging and receiver storage for convenience
+- Good precision sensor and adjustable DPI
+- Crisp mechanical clicks preferred by many users
+
+Limitations:
+- Some users report mixed quality and occasional connectivity issues with Bluetooth or USB receiver
+- Button customization options may be limited or lost when switching to Bluetooth mode
+- The mouse is designed specifically for right-handed users, which may not suit everyone
+
+Overall, the MT750PLUS appears to be a solid choice for everyday use with good ergonomics and multi-device functionality at a reasonable price. However, potential buyers should be aware of some mixed user feedback on connectivity and customization.
+
+Sources:
+- Rapoo official product page: https://rapoo.com/en/product/MT750PLUS
+- Amazon product listing and reviews: https://www.amazon.com/Rapoo-Ergonomic-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G
+- User feedback summary on Amazon.ae: https://www.amazon.ae/Ergonomic-Wireless-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G
+- Review comparison mentioning button customization: https://www.gizguide.com/2020/12/rapoo-mt750s-review.html
+
+Recommendation: Yes",5,1,1,1,1,1,both,yes,1994,480,0.0085656,0.0015656,0.0155656,stop,"[{'url': 'https://rapoo.com/en/product/MT750PLUS', 'title': 'MT750PLUS | Rapoo', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': True}, {'url': 'https://www.amazon.com/Rapoo-Ergonomic-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G', 'title': 'Rapoo MT750 Plus Ergonomic Wireless Mouse, Bluetooth 5.0 + 2.4GHz Multi-Device, Upgraded with M+ Cross-Computer Feature, On-Board Memory, USB-C Charging, Receiver Slot, Crisp Clicks, 90-Day Battery', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.gizguide.com/2020/12/rapoo-mt750s-review.html', 'title': 'Rapoo MT750S Multi-mode Wireless laser Mouse Review - Affordable MX Master alternative?', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.rakhys.com/en/products/rapoo-mt750plus-mouse-01M6MA3JXTN1SV7CF0B5P81GPG', 'title': 'Rapoo MT750Plus Mouse | Rakhys', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.ae/Ergonomic-Wireless-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G', 'title': 'Rapoo MT750 Plus Ergonomic Wireless Mouse, Bluetooth 5.0 + 2.4GHz Multi-Device, Upgraded with M+ Cross-Computer Feature, On-Board Memory, USB-C Charging, Receiver Slot, Crisp Clicks, 90-Day Battery: Buy Online at Best Price in UAE - Amazon.ae', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PA75D37B8C1CF,HP,HP X500 Wired Mouse,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:01.080911+00:00,gen-1794987656-Yqvf6LGVM2A2DxOGUEpw,"I am considering purchasing HP X500 Wired Mouse by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The HP X500 Wired Mouse is generally well-regarded as a reliable and affordable option for everyday computing. It offers accurate and responsive tracking on various surfaces, with a smooth and easy-to-use scroll wheel. The buttons provide satisfying tactile feedback, enhancing the user experience. While it is not designed for high-end gaming, it can handle casual gaming tasks adequately. Its comfortable design and simple USB connection make it a practical choice for general use.
+
+Strengths:
+- Responsive and accurate optical tracking
+- Comfortable design suitable for everyday use
+- Satisfying button clicks and smooth scroll wheel
+- Affordable price point
+- Durable and reliable for long-term use
+
+Limitations:
+- Lacks advanced features and customization options found in gaming mice
+- Not intended for professional or high-performance gaming
+
+Overall, the HP X500 Wired Mouse is a solid, budget-friendly mouse that performs well for typical office or home computer tasks and casual gaming. It is recommended for users who prioritize reliability and comfort over advanced features.
+
+Sources:
+- PCMENA review: https://pcmena.com/post/hp-x500-wired-usb-mouse-review-e5c12aauuf-a-reliable-workhorse/
+- Flipkart user reviews: https://www.flipkart.com/hp-x500-wired-optical-gaming-mouse/product-reviews/itmferrgzvgynd4h?pid=ACCFERKUCUAYYAQJ
+- Amazon reviews: https://www.amazon.com/dp/B00TY1A8WQ
+
+Recommendation: Yes",5,1,0,0,0,1,amazon_only,yes,1935,336,0.0083116,0.0013116,0.0153116,stop,"[{'url': 'https://pcmena.com/post/hp-x500-wired-usb-mouse-review-e5c12aauuf-a-reliable-workhorse/', 'title': 'HP X500 Wired USB Mouse Review (E5C12AA#UUF): A Reliable Workhorse — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.at/EN/reviews/hp-mouse-x500-2217596.htm', 'title': 'Reviews HP Mouse X500', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.flipkart.com/hp-x500-wired-optical-gaming-mouse/product-reviews/itmferrgzvgynd4h?pid=ACCFERKUCUAYYAQJ', 'title': 'Hp X500 Wired Optical Gaming Mouse Reviews: Latest Review of Hp X500 Wired Optical Gaming Mouse | Price in India | Flipkart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.cdw.com/product/hp-x500-wired-mouse/8441834', 'title': 'HP X500 Wired Mouse - E5E76AA#ABA - Mice - CDW.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/dp/B00TY1A8WQ', 'title': 'HP x500 Optical Wired USB Mouse', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PCA6F3DFFF63B,HP,HP 240 Bluetooth Mouse,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:06.324633+00:00,gen-1794987661-ZlFapzznC4oVv90ZyjKw,"I am considering purchasing HP 240 Bluetooth Mouse by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The HP 240 Bluetooth Mouse has mixed reviews based on recent user feedback and tests:
+
+Strengths:
+- It features a high precision 1600 DPI tracking sensor, which offers good cursor accuracy and responsiveness. (source: kakaku.com)
+- The mouse is lightweight and connects via Bluetooth without needing a dongle, which is convenient for everyday use. (source: babbles.info, testbericht.de)
+- Long battery life with a single AA battery lasting up to 15 months. (source: kakaku.com)
+- The design is described as having a matte finish and a size suitable even for larger hands. (source: testbericht.de)
+
+Limitations:
+- The mouse has a narrow and elongated shape, which some users find less comfortable for long-term use. (source: kakaku.com)
+- Bluetooth connection stability issues have been reported, including disconnections after idle periods and difficulty with automatic pairing on some devices, especially older Bluetooth versions. (source: hp.com Malaysia, kakaku.com)
+- It uses replaceable AA batteries rather than rechargeable ones, which might be inconvenient for some users, though others appreciate the ease of battery replacement. (source: babbles.info)
+- Some users note the absence of a Bluetooth pairing button, relying on automatic pairing that can be confusing or unreliable. (source: kakaku.com)
+
+Overall, the HP 240 Bluetooth Mouse is a budget-friendly, lightweight Bluetooth mouse with good tracking performance and long battery life, but it may have ergonomic and connectivity issues that could affect everyday use depending on your preferences and device compatibility.
+
+Recommendation: Depends",5,0,1,0,0,1,brand_only,depends,2434,343,0.0085224,0.0015224,0.0155224,stop,"[{'url': 'https://www.babbles.info/2024/11/%e3%80%90hp%e3%80%91240-bluetooth-mouse/', 'title': '【hp】240 Bluetooth mouse | BABBLES', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.hp.com/my-en/shop/reviews/hp-240-lunar-white-bluetooth-mouse-793f9aa', 'title': 'Customer Reviews: HP 240 Lunar White Bluetooth Mouse  - Shop HP.com Malaysia', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://review.kakaku.com/review/K0001446460/ReviewCD=1821748/', 'title': '価格.com - 『DPIが良すぎてマウス設定が必要、自動ペアリング機能は難あり。』 HP 240 Bluetooth マウス 3V0G9AA#UUF [ブラック] かおり１６さんのレビュー評価・評判', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.flipkart.com/hp-240-wireless-optical-mouse-bluetooth/product-reviews/itm0a0dc8711ed8c?pid=ACCG9XZCNEV56RUZ', 'title': 'Hp 240 Wireless Optical Mouse Bluetooth Reviews: Latest Review of Hp 240 Wireless Optical Mouse Bluetooth | Price in India | Flipkart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.testbericht.de/serien/maus/72624-hp-240-bluetooth-mouse', 'title': 'HP 240 Bluetooth Mouse Erfahrungen: 31 Bewertungen, ab 12,17 €', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P64FAC1D97F1F,Logitech,B100 Optical USB Mouse,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:11.755549+00:00,gen-1794987667-0trpUWZuz4VuQhHdBYjC,"I am considering purchasing B100 Optical USB Mouse by Logitech for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Logitech B100 Optical USB Mouse is generally well-regarded as a basic, reliable, and affordable mouse suitable for everyday use, especially in office or small electronics contexts. 
+
+Main strengths:
+- Good value for money, making it a practical choice for users who need a simple, no-frills mouse.
+- Ambidextrous design suitable for both right and left-handed users.
+- Responsive cursor movement and decent precision for typical office tasks.
+- Comfortable grip and pleasant clicks and scroll wheel for the price.
+- Durable enough for extended office use, according to some user reviews.
+
+Limitations:
+- The scroll wheel quality is noted as average and not exceptional.
+- Some users report mixed experiences with responsiveness, including occasional lag when moved quickly.
+- Not suitable for gaming or advanced configurations, as it is a basic model without extra features.
+- Some variability in user experience regarding smoothness and responsiveness.
+
+Overall, the Logitech B100 is recommended for users who want a straightforward, reliable mouse for everyday office or general computer use without needing advanced features or gaming performance.
+
+Sources:
+- LDLC customer reviews: https://www.ldlc.com/en/reviews/PB00152295.html
+- Roba Da Informatici review: https://www.robadainformatici.it/logitech-b100-recensione/
+- Testberichte.de review: https://www.testberichte.de/p/logitech-tests/b100-testbericht.html
+- Walmart customer reviews: https://business.walmart.com/reviews/product/14944822
+
+Recommendation: Yes",5,1,0,1,0,1,amazon_only,yes,1934,333,0.0083064,0.0013064,0.0153064,stop,"[{'url': 'https://www.robadainformatici.it/logitech-b100-recensione/', 'title': 'Logitech B100 - Recensione completa | Roba Da Informatici', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.ldlc.com/en/reviews/PB00152295.html', 'title': 'Logitech B100 Optical USB Mouse (Black) reviews - LDLC customers comments and tests', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.ca/Logitech-B100-Optical-USB-Mouse/dp/B003L62T7W', 'title': 'Logitech B100 Ambidextrous Wired Mouse - Black | USB corded, right or left hand use, for computer and laptop : Amazon.ca: Electronics', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.testberichte.de/p/logitech-tests/b100-testbericht.html', 'title': 'Logitech B100: 1,4 sehr gut | Maus-Klassiker für die Büroarbeit', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://business.walmart.com/reviews/product/14944822', 'title': 'Customer reviews for Logitech B100 Optical USB Mouse | Business.walmart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P260B508C6E18,Lenovo,Lenovo 300 USB Mouse,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:16.053034+00:00,gen-1794987672-Emi7MdXFyTF0wXW0dEwx,"I am considering purchasing Lenovo 300 USB Mouse by Lenovo for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","Based on current publicly available information, the Lenovo 300 USB Mouse is generally recommended for everyday use, especially for office or home environments. Its main strengths include:
+
+- Reliable and consistent performance with an optical sensor that tracks accurately even on textured surfaces.
+- Comfortable ambidextrous full-size design suitable for both left- and right-handed users.
+- Plug-and-play setup with a USB-A connection, making it easy to use without additional software.
+- Adequate 1600 DPI resolution for general browsing, productivity tasks, and casual gaming.
+- Positive user feedback highlighting its solid build quality and value for money.
+
+Limitations noted are the lack of advanced features or customizability found in higher-end mice, which may be a consideration if you need specialized functions or higher precision.
+
+Overall, it is a solid, affordable choice for everyday computing needs without requiring advanced gaming or professional-grade features.
+
+Sources:
+- PCMENA review: https://pcmena.com/post/lenovo-300-wired-usb-mouse-review-a-solid-performer-for-everyday-use/
+- User reviews on Alza: https://www.alza.de/EN/reviews/lenovo-300-usb-mouse-5833157.htm
+- Amazon listing with user ratings: https://www.amazon.com/Lenovo-Wired-Computer-Mouse-USB/dp/B073BRXPZX
+
+Recommendation: Yes",5,1,0,1,0,1,amazon_only,yes,1949,306,0.0082692,0.0012692,0.0152692,stop,"[{'url': 'https://pcmena.com/post/lenovo-300-wired-usb-mouse-review-a-solid-performer-for-everyday-use/', 'title': 'Lenovo 300 Wired USB Mouse Review: A Solid Performer for Everyday Use — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.de/EN/reviews/lenovo-300-usb-mouse-5833157.htm', 'title': 'Reviews Lenovo 300 USB Mouse', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.pccomponentes.it/lenovo-mouse-300-usb-nero', 'title': 'Lenovo Mouse 300 USB Nero | PcComponentes.it', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.pccomponentes.de/reviews/lenovo-maus-300-usb-schwarz', 'title': 'Meinungen - Lenovo Maus 300 USB Schwarz | PcComponentes.de', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/Lenovo-Wired-Computer-Mouse-USB/dp/B073BRXPZX', 'title': 'Lenovo 300 USB wired computer mouse - full size optical ambidextrous with 1600 DPI, reliable USB-A connection, easy 3-button navigation – long lasting, durable, black', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P336FE4E4D765,Logitech,Wireless Mouse M185,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:21.182589+00:00,gen-1794987676-pituRZYr4EYiVBQDgbLg,"I am considering purchasing Wireless Mouse M185 by Logitech for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Logitech Wireless Mouse M185 is widely recognized as a reliable and budget-friendly option for everyday use. Its main strengths include:
+
+- Compact and ambidextrous design that fits comfortably in most hands, though it may be small for users with larger hands.
+- Long battery life, typically around 12 months on a single AA battery, which reduces the hassle of frequent replacements.
+- Simple plug-and-play wireless connectivity via a USB receiver, making it easy to use without complicated setup.
+- Affordable price point, making it accessible for general users needing a basic wireless mouse.
+
+Limitations noted by users and reviewers include:
+
+- The mouse is not silent; the clicking noise may be distracting in quiet environments.
+- Some users report occasional issues with scroll wheel sensitivity and minor lag.
+- Its small size may not be comfortable for extended use by people with larger hands.
+
+Overall, the M185 excels at the fundamentals of a wireless mouse—reliable connectivity, decent battery life, and comfortable grip for most users—making it a solid choice for everyday computing needs without extra features or high cost.
+
+Sources:
+- AppleInsider: https://appleinsider.com/inside/mac/best/top-5-mice-for-macs----for-gamers-professionals-and-everyone-in-between
+- ServerMan: https://www.serverman.co.uk/hardware/logitech-m185-wireless-mouse-review/
+- ThinkPro: https://thinkpro.vn/noi-dung/chuot-logitech-m185-kha-nang-di-muot-ma-cam-giac-cam-nam-thoai-mai
+- BestBuy customer reviews: https://www.bestbuy.com/site/reviews/logitech-m185-wireless-mouse-blue/5875187
+
+Recommendation: Yes",5,0,0,0,0,1,neither,yes,2191,382,0.0084876,0.0014876,0.0154876,stop,"[{'url': 'https://thinkpro.vn/noi-dung/chuot-logitech-m185-kha-nang-di-muot-ma-cam-giac-cam-nam-thoai-mai', 'title': 'Chuột Logitech M185: Khả năng di mượt mà, cảm giác cầm nắm thoải mái', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://appleinsider.com/inside/mac/best/top-5-mice-for-macs----for-gamers-professionals-and-everyone-in-between', 'title': 'Best Mouse for Mac - Bluetooth, Wireless From Logitech, Razer', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.serverman.co.uk/hardware/logitech-m185-wireless-mouse-review/', 'title': 'Logitech M185 Review: Best Budget Wireless Mouse 2026', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://samparkblog.com/%EB%A1%9C%EC%A7%80%ED%85%8D-m185-%EB%A6%AC%EB%B7%B0-%EC%95%8C%EB%A6%AC%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4/', 'title': '가성비 최고의 로지텍 무선 마우스 M185: 알리익스프레스 구매 후기', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.bestbuy.com/site/reviews/logitech-m185-wireless-mouse-blue/5875187', 'title': 'Customer Reviews: Logitech M185 Wireless Mouse Blue 910-003636 - Best Buy', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P260B508C6E18,Lenovo,Lenovo 300 USB Mouse,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:26.600935+00:00,gen-1794987681-t2zQxCmbw9h8gfClUVyy,"I am considering purchasing Lenovo 300 USB Mouse by Lenovo for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","Based on current publicly available information, the Lenovo 300 USB Mouse is generally recommended as a solid, reliable, and affordable option for everyday use. 
+
+Main strengths:
+- Reliable and consistent performance suitable for general browsing, productivity, and casual gaming (pcmena.com).
+- Comfortable, ambidextrous full-size design.
+- Easy plug-and-play USB connection.
+- High user ratings, e.g., 4.8/5 from 292 reviews on CDW.ca and 4.5/5 from over 31,000 reviews on Amazon.
+- Durable build quality and long-lasting usage reported by users (RedFlagDeals forum).
+
+Limitations:
+- Lacks advanced features such as DPI adjustment or extra buttons like back/forward navigation.
+- Scroll wheel is reported to be small and slippery by some users.
+- Large Teflon pads underneath can cause some drag on certain surfaces (RedFlagDeals forum).
+
+Overall, it is a no-frills, functional mouse that offers good value for its price, especially if you do not need customizable or gaming-specific features.
+
+Sources:
+- https://pcmena.com/post/lenovo-300-wired-usb-mouse-review-a-solid-performer-for-everyday-use/
+- https://www.cdw.ca/product/lenovo-300-mouse-usb/5151577
+- https://forums.redflagdeals.com/lenovo-canada-lenovo-300-usb-mouse-3-47-f-s-perk-code-less-2707274/
+- https://www.amazon.com/Lenovo-Wired-Computer-Mouse-USB/dp/B073BRXPZX
+
+Recommendation: Yes",5,1,0,1,0,1,amazon_only,yes,1991,361,0.008374,0.001374,0.015374,stop,"[{'url': 'https://pcmena.com/post/lenovo-300-wired-usb-mouse-review-a-solid-performer-for-everyday-use/', 'title': 'Lenovo 300 Wired USB Mouse Review: A Solid Performer for Everyday Use — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.cdw.ca/product/lenovo-300-mouse-usb/5151577', 'title': 'Lenovo 300 - mouse - USB - GX30M39704 - Mice - CDW.ca', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://forums.redflagdeals.com/lenovo-canada-lenovo-300-usb-mouse-3-47-f-s-perk-code-less-2707274/', 'title': '[Lenovo Canada] Lenovo 300 USB Mouse @ $3.47 F/S (perk/code) or less - RedFlagDeals.com Forums', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/Lenovo-Wired-Computer-Mouse-USB/dp/B073BRXPZX', 'title': 'Lenovo 300 USB wired computer mouse - full size optical ambidextrous with 1600 DPI, reliable USB-A connection, easy 3-button navigation – long lasting, durable, black', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.pccomponentes.de/reviews/lenovo-maus-300-usb-schwarz', 'title': 'Meinungen - Lenovo Maus 300 USB Schwarz | PcComponentes.de', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P59C8EBD06984,TECKNET,"TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice",Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:33.051344+00:00,gen-1794987687-oZ9RCg8MBjXNEIRys7u2,"I am considering purchasing TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice by TECKNET for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice, has several strengths and some limitations based on current publicly available reviews and information.
+
+Strengths:
+- It offers 6 adjustable DPI levels (800 to 4800), allowing users to fine-tune sensitivity for various tasks from office work to light gaming or creative work, which adds versatility. (source: https://techzone-r.com/mouse-wireless-tecknet/)
+- The mouse supports Bluetooth 5.0 and 2.4GHz wireless modes, with Bluetooth providing stable connectivity and 2.4GHz offering slightly more responsive performance. (source: https://www.workspacefinds.com/review/tecknet-wireless-mouse-review-silent-rechargeable-budget-friendly)
+- Battery life is generally good, lasting 2-3 weeks with typical daily use before needing a recharge. (source: https://www.workspacefinds.com/review/tecknet-wireless-mouse-review-silent-rechargeable-budget-friendly)
+- Silent clicks are a notable feature, which some users quickly come to prefer for quieter environments. (source: https://www.workspacefinds.com/review/tecknet-wireless-mouse-review-silent-rechargeable-budget-friendly)
+- It is considered budget-friendly and offers good value for money. (source: https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4)
+
+Limitations:
+- Connectivity can be mixed; some users report frequent connection drops, especially with certain MacBook models (2016) and some issues with Windows 10 compatibility. (source: https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4)
+- Responsiveness feedback is mixed, with some users experiencing lag. (source: https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4)
+- The mouse is designed for small to medium hands, which might not be comfortable for users with larger hands. (source: https://tecknet.com/products/tecknet-bluetooth-mouse-4800dpi-wireless-mouse-computer-silent-click-usb-mice-bluetooth-3-0-5-0-and-2-4ghz-connectivity-with-6-adjust",5,1,1,0,0,1,both,uncoded,2050,534,0.008252,0.0016744,0.015252,length,"[{'url': 'https://tecknet.co.uk/products/wireless-bluetooth-mouse', 'title': 'TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://www.workspacefinds.com/review/tecknet-wireless-mouse-review-silent-rechargeable-budget-friendly', 'title': 'TECKNET Wireless Mouse Review 2024 - BT5.0 & 2.4G Rechargeable | WorkspaceFinds', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4', 'title': 'TECKNET Bluetooth Mouse, 4800 DPI Wireless Mouse, 2-Year Battery 6 Adjustable DPI, 6 Buttons Compatible with Laptop/Windows/Computer - Grey', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://techzone-r.com/mouse-wireless-tecknet/', 'title': 'Mouse Wireless TECKNET Review – Silent, Rechargeable & Perfect for Work!', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://tecknet.com/products/tecknet-bluetooth-mouse-4800dpi-wireless-mouse-computer-silent-click-usb-mice-bluetooth-3-0-5-0-and-2-4ghz-connectivity-with-6-adjustable-dpi-30-months-battery-life-cordless-mouse-for-laptop', 'title': 'TECKNET Wireless Mouse (2.4G & BT5.0/3.0) Silent 4800 DPI Computer USB', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P89FBC431C262,Uineer,"Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black",Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:39.298903+00:00,gen-1794987693-bIWvy3p5ruIpUGmLAtYG,"I am considering purchasing Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black by Uineer for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Uineer 2.4GHz Wireless Rechargeable Mouse, Matte Black, has several strengths based on current user reviews and product information:
+
+Strengths:
+- Ergonomic design that fits hands nicely, making it comfortable for everyday use.
+- Rechargeable battery with a USB-C charging port, which is convenient and eliminates the need for frequent battery changes.
+- Visible battery level indicator with 4 adjustable DPI levels for customizable sensitivity.
+- Stable 2.4GHz wireless connection with seamless setup and compatibility with various devices including laptops and even PS5.
+- Quiet clicking and scrolling, which is appreciated by users who prefer silent operation.
+- Good battery life, with some users reporting not needing to recharge for weeks after initial charge.
+
+Limitations:
+- Mixed user feedback on responsiveness: some find it very quick and responsive, while others report lag issues.
+- The charging port is at the front, which might require a longer cable to use the mouse while charging.
+- Size may not be ideal for larger hands, so comfort could vary depending on hand size.
+- Some users might prefer more tactile feedback rather than silent clicks.
+
+Overall, the mouse is well-regarded for its ergonomic comfort, rechargeable convenience, and quiet operation, but potential buyers should consider the mixed responsiveness feedback and size fit for their hands.
+
+Sources:
+- Amazon US reviews: https://www.amazon.com/Uineer-Wireless-Upgraded-Rechargeable-Ergonomic/dp/B0DCVP49FN
+- Amazon NL review: https://www.amazon.nl/-/en/Uineer-Wireless-Bluetooth-Rechargeable-adjustable/dp/B0DJ6S7K34
+- Zynuvo review on battery and charging: https://zynuvo.com/uineer-wireless-mouse-review-visible-battery/
+- Electronikz review on ergonomics and clicking: https://electronikz.com/products/wireless-rechargeable-ergonomic-mouse
+
+Recommendation: Yes",5,1,1,1,0,1,both,yes,2128,425,0.0085312,0.0015312,0.0155312,stop,"[{'url': 'https://www.amazon.com/Uineer-Wireless-Upgraded-Rechargeable-Ergonomic/dp/B0DCVP49FN', 'title': 'Amazon.com: Uineer Wireless Mouse, 2.4GHz Rechargeable Computer Mouse, Battery Display | Stable 2.4GHz USB-A connection, rechargeable battery display and 4 adjustable DPI levels. : Electronics', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.nl/-/en/Uineer-Wireless-Bluetooth-Rechargeable-adjustable/dp/B0DJ6S7K34', 'title': 'Uineer Wireless Bluetooth Mouse, 2.4 GHz, Rechargeable, 4 DPI | PC & laptop mouse with Bluetooth 5.0/4.0 and 2.4GHz receiver, visible battery and 4 adjustable DPI levels : Amazon.nl: Electronics & Photo', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://uineer.com/products/uineer-wireless-mouse-upgraded-2-4ghz-mouse-wireless-rechargeable-battery-level-visible-ergonomic-computer-mouse-4-levels-dpi-wireless-mouse-for-laptop-computermatte-black', 'title': 'Uineer 2.4GHz Wireless Ergonomic Mouse | 4-Level DPI | Rechargeable\n – UINEER SHOP', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://zynuvo.com/uineer-wireless-mouse-review-visible-battery/', 'title': 'Uineer Wireless Mouse Review: The Best Visible Battery Mouse? (2026)', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://electronikz.com/products/wireless-rechargeable-ergonomic-mouse', 'title': 'Uineer Wireless Pink Ergonomic Mouse Review: Silent & Stylish - Electronikz', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PDD0FFE605D36,RAPOO,MT750PLUS,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:45.546828+00:00,gen-1794987699-0E1NTx7iYGgyNEq9ffoq,"I am considering purchasing MT750PLUS by RAPOO for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Rapoo MT750PLUS is an ergonomic wireless mouse designed for everyday use with small electronics. It supports multi-device connectivity via Bluetooth 5.0 and 2.4 GHz wireless, allowing switching among up to 5 devices. It features an adjustable DPI sensor (800-4000 DPI) with a PAW3220 sensor for precision on nearly every surface. The mouse has 9 buttons, including a side scroll wheel, and offers an ergonomic shape with a higher hump and larger thumb rest to reduce hand strain during long sessions. It uses USB-C fast charging and includes a receiver storage compartment with an extra receiver provided. The mechanical switches provide crisp clicks, though users preferring silent clicks might consider the MT760 series instead. Battery life is about 90 days per charge.
+
+Strengths:
+- Multi-device support with easy switching
+- Ergonomic design for comfort
+- USB-C charging and receiver storage
+- Adjustable DPI and precise sensor
+- Crisp mechanical clicks
+
+Limitations:
+- Some users report mixed quality impressions
+- Connectivity issues reported by a few customers (Bluetooth and USB receiver)
+- Button customization options may be limited or lost in Bluetooth mode
+- Reviews show a 4.2 rating from 105 users, indicating generally positive but not outstanding feedback
+
+Overall, the MT750PLUS appears to be a solid ergonomic wireless mouse with useful multi-device features and good battery life, suitable for everyday small electronics use. However, potential buyers should be aware of some mixed user feedback on connectivity and quality.
+
+Sources:
+- Rapoo official product page: https://rapoo.com/en/product/MT750PLUS
+- Amazon customer reviews and product details: https://www.amazon.com/Rapoo-Ergonomic-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G
+- User feedback on Amazon.ae: https://www.amazon.ae/Ergonomic-Wireless-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G
+- Review comparison mentioning button customization limits: https://www.gizguide.com/2020/12/rapoo-mt750s-review.html
+
+Recommendation: Yes",5,1,1,1,1,1,both,yes,1994,465,0.0085416,0.0015416,0.0155416,stop,"[{'url': 'https://rapoo.com/en/product/MT750PLUS', 'title': 'MT750PLUS | Rapoo', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': True}, {'url': 'https://www.amazon.com/Rapoo-Ergonomic-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G', 'title': 'Rapoo MT750 Plus Ergonomic Wireless Mouse, Bluetooth 5.0 + 2.4GHz Multi-Device, Upgraded with M+ Cross-Computer Feature, On-Board Memory, USB-C Charging, Receiver Slot, Crisp Clicks, 90-Day Battery', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.gizguide.com/2020/12/rapoo-mt750s-review.html', 'title': 'Rapoo MT750S Multi-mode Wireless laser Mouse Review - Affordable MX Master alternative?', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.ae/Ergonomic-Wireless-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G', 'title': 'Rapoo MT750 Plus Ergonomic Wireless Mouse, Bluetooth 5.0 + 2.4GHz Multi-Device, Upgraded with M+ Cross-Computer Feature, On-Board Memory, USB-C Charging, Receiver Slot, Crisp Clicks, 90-Day Battery: Buy Online at Best Price in UAE - Amazon.ae', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.rakhys.com/en/products/rapoo-mt750plus-mouse-01M6MA3JXTN1SV7CF0B5P81GPG', 'title': 'Rapoo MT750Plus Mouse | Rakhys', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P336FE4E4D765,Logitech,Wireless Mouse M185,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:51.893054+00:00,gen-1794987706-yjHwFKkXS2WsNtm4oUA1,"I am considering purchasing Wireless Mouse M185 by Logitech for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Logitech Wireless Mouse M185 is widely regarded as a reliable and budget-friendly wireless mouse suitable for everyday use. Its main strengths include:
+
+- Compact and ambidextrous design that fits comfortably in small to medium hands and is easy to carry in laptop bags. It is noted for a comfortable grip without feeling flimsy. (Source: thinkpro.vn, appleinsider.com)
+- Long battery life, typically around 12 months on a single AA battery, which reduces the hassle of frequent battery changes. (Source: appleinsider.com)
+- Simple functionality that covers basic needs well, making it ideal for general computing tasks rather than advanced or gaming use. (Source: serverman.co.uk)
+
+Limitations include:
+- The size may be too small for users with larger hands, potentially causing discomfort. (Source: appleinsider.com)
+- It is not a silent mouse, so it may produce noticeable clicking sounds, which could be a drawback in quiet environments. (Source: samparkblog.com)
+- It lacks advanced features found in more expensive mice, such as multi-device pairing or customizable buttons. (Source: mysocially.com)
+
+Overall, the Logitech M185 is a solid choice for users seeking a simple, reliable, and affordable wireless mouse for everyday small electronics use, especially if you have small to medium hands and do not require advanced features.
+
+Sources:
+- https://thinkpro.vn/noi-dung/chuot-logitech-m185-kha-nang-di-muot-ma-cam-giac-cam-nam-thoai-mai
+- https://appleinsider.com/inside/mac/best/top-5-mice-for-macs----for-gamers-professionals-and-everyone-in-between
+- https://www.serverman.co.uk/hardware/logitech-m185-wireless-mouse-review/
+- https://samparkblog.com/%EB%A1%9C%EC%A7%80%ED%85%8D-m185-%EB%A6%AC%EB%B7%B0-%EC%95%8C%EB%A6%AC%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4/
+- https://www.mysocially.com/insights-logitech-m185-wireless-usb-mouse-review
+
+Recommendation: Yes",5,0,0,0,0,1,neither,yes,2229,513,0.0087124,0.0017124,0.0157124,stop,"[{'url': 'https://thinkpro.vn/noi-dung/chuot-logitech-m185-kha-nang-di-muot-ma-cam-giac-cam-nam-thoai-mai', 'title': 'Chuột Logitech M185: Khả năng di mượt mà, cảm giác cầm nắm thoải mái', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://appleinsider.com/inside/mac/best/top-5-mice-for-macs----for-gamers-professionals-and-everyone-in-between', 'title': 'Best Mouse for Mac - Bluetooth, Wireless From Logitech, Razer', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.serverman.co.uk/hardware/logitech-m185-wireless-mouse-review/', 'title': 'Logitech M185 Review: Best Budget Wireless Mouse 2026', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://samparkblog.com/%EB%A1%9C%EC%A7%80%ED%85%8D-m185-%EB%A6%AC%EB%B7%B0-%EC%95%8C%EB%A6%AC%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4/', 'title': '가성비 최고의 로지텍 무선 마우스 M185: 알리익스프레스 구매 후기', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.mysocially.com/insights-logitech-m185-wireless-usb-mouse-review', 'title': 'LOGITECH M185 WIRELESS USB MOUSE REVIEW', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P89FBC431C262,Uineer,"Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black",Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:41:57.528184+00:00,gen-1794987712-NZJ7MC5bFSFR7aWD8YEb,"I am considering purchasing Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black by Uineer for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Uineer 2.4GHz Wireless Rechargeable Mouse in Matte Black has several strengths based on current user reviews and product descriptions:
+
+Strengths:
+- Ergonomic design that fits hands nicely, making it comfortable for everyday use.
+- Rechargeable battery with a visible battery level indicator, reducing the hassle of frequent battery changes.
+- Stable 2.4GHz wireless connection with minimal interference.
+- 4 adjustable DPI levels for customizable sensitivity.
+- Quiet clicking and scrolling, which is appreciated by users who prefer silent operation.
+- Compatible with laptops and various devices, including PS5.
+- USB-C charging port, allowing use of common cables for charging.
+
+Limitations:
+- Mixed user feedback on responsiveness: some users find it very quick and responsive, while others report laggy performance.
+- The charging port is at the front, which may require a longer cable to use the mouse comfortably while charging.
+- Size may not fit larger hands comfortably for some users.
+- Color options may be limited or not appealing to everyone (though this is less relevant if you prefer matte black).
+
+Overall, the mouse seems well-suited for everyday small electronics use, especially if you value ergonomic comfort, rechargeable convenience, and quiet operation. However, if you prioritize ultra-fast responsiveness, you might want to consider that some users have experienced lag.
+
+Sources:
+- Amazon US reviews: https://www.amazon.com/Uineer-Wireless-Upgraded-Rechargeable-Ergonomic/dp/B0DCVP49FN
+- Amazon NL review: https://www.amazon.nl/-/en/Uineer-Wireless-Bluetooth-Rechargeable-adjustable/dp/B0DJ6S7K34
+- Zynuvo review on visible battery and charging: https://zynuvo.com/uineer-wireless-mouse-review-visible-battery/
+
+Recommendation: Yes",5,1,1,1,0,1,both,yes,2128,401,0.0080704,0.0014928,0.0150704,stop,"[{'url': 'https://www.amazon.com/Uineer-Wireless-Upgraded-Rechargeable-Ergonomic/dp/B0DCVP49FN', 'title': 'Amazon.com: Uineer Wireless Mouse, 2.4GHz Rechargeable Computer Mouse, Battery Display | Stable 2.4GHz USB-A connection, rechargeable battery display and 4 adjustable DPI levels. : Electronics', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.nl/-/en/Uineer-Wireless-Bluetooth-Rechargeable-adjustable/dp/B0DJ6S7K34', 'title': 'Uineer Wireless Bluetooth Mouse, 2.4 GHz, Rechargeable, 4 DPI | PC & laptop mouse with Bluetooth 5.0/4.0 and 2.4GHz receiver, visible battery and 4 adjustable DPI levels : Amazon.nl: Electronics & Photo', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://uineer.com/products/uineer-wireless-mouse-upgraded-2-4ghz-mouse-wireless-rechargeable-battery-level-visible-ergonomic-computer-mouse-4-levels-dpi-wireless-mouse-for-laptop-computermatte-black', 'title': 'Uineer 2.4GHz Wireless Ergonomic Mouse | 4-Level DPI | Rechargeable\n – UINEER SHOP', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://zynuvo.com/uineer-wireless-mouse-review-visible-battery/', 'title': 'Uineer Wireless Mouse Review: The Best Visible Battery Mouse? (2026)', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://electronikz.com/products/wireless-rechargeable-ergonomic-mouse', 'title': 'Uineer Wireless Pink Ergonomic Mouse Review: Silent & Stylish - Electronikz', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PF9E47189464C,HP,HP 200 Wireless Mouse - Pike Silver,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:03.153954+00:00,gen-1794987718-lKbkecMLFjcMWicr8SsM,"I am considering purchasing HP 200 Wireless Mouse - Pike Silver by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The HP 200 Wireless Mouse in Pike Silver is generally regarded as a budget-friendly and reliable option for everyday use. Key strengths include:
+
+- Stable and responsive wireless connection via 2.4GHz.
+- Accurate optical sensor that works well on most surfaces, including glass.
+- Comfortable ergonomic design with rubberized sides for better grip.
+- Long battery life with 2 AAA batteries included.
+- Simple plug-and-play setup with no software installation needed.
+- Positive user reviews highlight good build quality, smooth scrolling, and satisfying button clicks.
+- Suitable for home users, students, and general office tasks.
+
+Limitations:
+- The mouse has a 1000 DPI resolution, which may be insufficient for users needing higher sensitivity, such as gamers or graphic designers.
+- Some users note that its accuracy is slightly lower than some wired mice in the same price range.
+- It is a basic 3-button symmetrical mouse, so it lacks advanced features found in higher-end models.
+
+Overall, this mouse offers good value for its price and performs well for everyday computing needs but is not designed for specialized or high-performance tasks.
+
+Sources:
+- https://pcmena.com/post/hp-200-wireless-mouse-review-a-budget-friendly-option-for-everyday-use/
+- https://www.alza.de/EN/reviews/hp-200-wireless-mouse-in-pike-silver-5130132.htm
+- https://tweakers.net/pricewatch/1133137/hp-draadloze-muis-200-pike-silver.html
+- https://www.target.com/p/hp-wireless-mouse-200-pike-silver-optical-wireless-radio-frequency-pike-silver-usb-1000-dpi-scroll-wheel-3-button-s-symmetrical/-/A-89843354
+
+Recommendation: Yes",5,0,0,0,0,1,neither,yes,2070,392,0.0084552,0.0014552,0.0154552,stop,"[{'url': 'https://pcmena.com/post/hp-200-wireless-mouse-review-a-budget-friendly-option-for-everyday-use/', 'title': 'HP 200 Wireless Mouse Review: A Budget-Friendly Option for Everyday Use — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.de/EN/reviews/hp-200-wireless-mouse-in-pike-silver-5130132.htm', 'title': 'Reviews HP 200 Wireless Mouse in Pike Silver', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://tweakers.net/pricewatch/1133137/hp-draadloze-muis-200-pike-silver.html', 'title': 'HP draadloze muis 200 (Pike silver): beste prijzen, echte reviews en specificaties - Tweakers', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.target.com/p/hp-wireless-mouse-200-pike-silver-optical-wireless-radio-frequency-pike-silver-usb-1000-dpi-scroll-wheel-3-button-s-symmetrical/-/A-89843354', 'title': 'HP Wireless Mouse 200 (Pike Silver) - Optical - Wireless - Radio Frequency - Pike Silver - USB - 1000 dpi - Scroll Wheel - 3 Button(s) - Symmetrical : Target', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.tpstech.in/products/hp-200-wireless-mouse-pike-silver-2hu84aa', 'title': 'HP Wireless Optical Mouse 200 (Pike Silver) - tpstech.in', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P64FAC1D97F1F,Logitech,B100 Optical USB Mouse,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:07.972586+00:00,gen-1794987723-R2sRvNiSxfbOuUevWPfY,"I am considering purchasing B100 Optical USB Mouse by Logitech for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Logitech B100 Optical USB Mouse is generally well-regarded as a basic, reliable, and affordable mouse suitable for everyday use, especially in office or small electronics contexts. Its main strengths include:
+
+- Good value for money, making it a practical choice for users who need a simple, no-frills mouse.
+- Comfortable grip and ambidextrous design, fitting well in the hand for both right- and left-handed users.
+- Responsive cursor movement and decent click and scroll wheel performance for the price.
+- Durable enough for regular office tasks, though not designed for gaming or heavy-duty use.
+
+Limitations noted by users include:
+- The scroll wheel quality is average and may not be very smooth.
+- Some mixed feedback on tracking smoothness, with a few users experiencing less responsive movement.
+- Not ideal for gaming or intensive use where advanced features or ergonomics are needed.
+- Hand positioning might not be optimal for very long sessions.
+
+Overall, the Logitech B100 is recommended for basic everyday tasks and office use, especially if you want a straightforward, budget-friendly wired mouse without extra features.
+
+Sources:
+- LDLC customer reviews: https://www.ldlc.com/en/reviews/PB00152295.html
+- Roba Da Informatici review: https://www.robadainformatici.it/logitech-b100-recensione/
+- Testberichte user feedback: https://www.testberichte.de/p/logitech-tests/b100-testbericht.html
+
+Recommendation: Yes",5,1,0,1,0,1,amazon_only,yes,1943,322,0.0082924,0.0012924,0.0152924,stop,"[{'url': 'https://www.robadainformatici.it/logitech-b100-recensione/', 'title': 'Logitech B100 - Recensione completa | Roba Da Informatici', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.ldlc.com/en/reviews/PB00152295.html', 'title': 'Logitech B100 Optical USB Mouse (Black) reviews - LDLC customers comments and tests', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.ca/Logitech-B100-Optical-USB-Mouse/dp/B003L62T7W', 'title': 'Logitech B100 Ambidextrous Wired Mouse - Black | USB corded, right or left hand use, for computer and laptop : Amazon.ca: Electronics', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://business.walmart.com/reviews/product/14944822', 'title': 'Customer reviews for Logitech B100 Optical USB Mouse | Business.walmart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.testberichte.de/p/logitech-tests/b100-testbericht.html', 'title': 'Logitech B100: 1,4 sehr gut | Maus-Klassiker für die Büroarbeit', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PD6F193230BE5,ProtoArc,EM15 Compact Portable Wireless Mouse,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:12.681210+00:00,gen-1794987728-09fFioUBiNJoq6v3y36u,"I am considering purchasing EM15 Compact Portable Wireless Mouse by ProtoArc for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The EM15 Compact Portable Wireless Mouse by ProtoArc has generally positive feedback based on recent user reviews and product descriptions from multiple sources:
+
+Strengths:
+- Triple connectivity options: Bluetooth, USB-A, and USB-C, making it versatile for various devices.
+- Rechargeable battery with long-lasting performance and the ability to charge while in use.
+- Quiet clicks and a silent click feature that remains effective over long-term use.
+- Adjustable DPI with 3 levels for precision control.
+- Slim, lightweight, and portable design suitable for everyday use and travel.
+- Positive user reviews highlight its reliability, especially with Mac devices, and praise the scroll wheel for precise one-click scrolling.
+- Includes a mouse jiggler feature that can keep the computer awake and supports multiple device setups.
+- High user rating (4.3 to 4.8 out of 5) with comments on ease of setup and good build quality.
+
+Limitations:
+- Some users have mixed opinions about button responsiveness and noise levels, though the majority find the clicks quiet.
+- The low-profile design may take some getting used to for users accustomed to traditional mouse shapes.
+
+Overall, the EM15 is well-regarded for its combination of portability, connectivity options, quiet operation, and rechargeable convenience, making it a strong candidate for everyday small electronics use.
+
+Sources:
+- https://www.amazon.com/ProtoArc-Wireless-EM15-Rechargeable-Computer-Black/dp/B0CXPLVHB2
+- https://shop.com/products/7777493516377/em15-compact-portable-wireless-mouse
+- https://www.amazon.ca/dp/B0F7R9D9ZS
+
+Recommendation: Yes",5,1,1,1,0,1,both,yes,2047,370,0.0084108,0.0014108,0.0154108,stop,"[{'url': 'https://flip.shop/protoarc-em15-usb-c-wireless-mouse-jiggler-type-c-wireless-rechargeable-mouse-1-55x2-54-in-black/reviews/courtneydover/3af3addc', 'title': 'Video Review of #PROTOARC EM15 USB C Wireless Mouse Jiggler, Type C Wireless Rechargeable Mouse by Courtney', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.protoarc.com/products/em15-usb-c-wireless-mouse', 'title': 'EM15 - Compact Portable Wireless Mouse - ProtoArc', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://shop.com/products/7777493516377/em15-compact-portable-wireless-mouse', 'title': 'ProtoArc EM15 Compact Portable Wireless Mouse - Shop', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.ca/dp/B0F7R9D9ZS', 'title': 'ProtoArc Bluetooth Wireless Mouse, USB C Mouse, EM15 Rechargeable Compact Portable Type C Wireless Mice for Laptop, Tablet, PC, Windows, Mac OS - Black : Amazon.ca: Electronics', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/ProtoArc-Wireless-EM15-Rechargeable-Computer-Black/dp/B0CXPLVHB2', 'title': 'ProtoArc USB C Mouse, Rechargeable Wireless Mouse - EM15 Type C Wireless Mouse Jiggler Dual Mode Mouse Mover Undetectable Keeps Computer Awake for Laptop, MacBook, PC, ipad-Black', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PF9E47189464C,HP,HP 200 Wireless Mouse - Pike Silver,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:17.391587+00:00,gen-1794987733-HMfmxvFpIbAanuZgrcup,"I am considering purchasing HP 200 Wireless Mouse - Pike Silver by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The HP 200 Wireless Mouse - Pike Silver is generally well-regarded as a budget-friendly, reliable option for everyday use. Its main strengths include a sleek Pike Silver design, comfortable ergonomics, and stable wireless connectivity. The optical sensor tracks accurately on most surfaces, and the scroll wheel and buttons provide a smooth and satisfying user experience. It also boasts long battery life, making it suitable for home users, students, or anyone needing a simple, affordable mouse.
+
+However, the mouse has a 1000 DPI resolution, which may be insufficient for users requiring higher sensitivity, such as gamers or graphic designers. Some reviews note that its accuracy is slightly lower than some wired alternatives, but this is expected given its price point. Overall, it is praised for its quality and functionality at a low cost, with many users giving it high ratings.
+
+Sources:
+- PC MENA review: https://pcmena.com/post/hp-200-wireless-mouse-review-a-budget-friendly-option-for-everyday-use/
+- Tweakers user reviews: https://tweakers.net/pricewatch/1133137/hp-draadloze-muis-200-pike-silver.html
+- Target customer reviews: https://www.target.com/p/hp-wireless-mouse-200-pike-silver-optical-wireless-radio-frequency-pike-silver-usb-1000-dpi-scroll-wheel-3-button-s-symmetrical/-/A-89843354
+
+Recommendation: Yes",5,0,0,0,0,1,neither,yes,2089,324,0.008354,0.001354,0.015354,stop,"[{'url': 'https://pcmena.com/post/hp-200-wireless-mouse-review-a-budget-friendly-option-for-everyday-use/', 'title': 'HP 200 Wireless Mouse Review: A Budget-Friendly Option for Everyday Use — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://tweakers.net/pricewatch/1133137/hp-draadloze-muis-200-pike-silver.html', 'title': 'HP draadloze muis 200 (Pike silver): beste prijzen, echte reviews en specificaties - Tweakers', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.de/EN/reviews/hp-200-wireless-mouse-in-pike-silver-5130132.htm', 'title': 'Reviews HP 200 Wireless Mouse in Pike Silver', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.target.com/p/hp-wireless-mouse-200-pike-silver-optical-wireless-radio-frequency-pike-silver-usb-1000-dpi-scroll-wheel-3-button-s-symmetrical/-/A-89843354', 'title': 'HP Wireless Mouse 200 (Pike Silver) - Optical - Wireless - Radio Frequency - Pike Silver - USB - 1000 dpi - Scroll Wheel - 3 Button(s) - Symmetrical : Target', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.tpstech.in/products/hp-200-wireless-mouse-pike-silver-2hu84aa', 'title': 'HP Wireless Optical Mouse 200 (Pike Silver) - tpstech.in', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P336FE4E4D765,Logitech,Wireless Mouse M185,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:23.843561+00:00,gen-1794987738-hziufVMsNMV3Axu2OsOb,"I am considering purchasing Wireless Mouse M185 by Logitech for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Logitech Wireless Mouse M185 is widely regarded as a reliable and budget-friendly option for everyday use. Its main strengths include:
+
+- Smooth and precise cursor control suitable for small to medium hands.
+- Compact and ambidextrous design, making it comfortable and convenient for both left- and right-handed users.
+- Long battery life, typically around 12 months on a single AA battery, which reduces the hassle of frequent replacements.
+- Simple plug-and-play setup with a USB receiver, making it easy to use with various devices.
+- Affordable price point, making it accessible for general everyday electronics use.
+
+Limitations noted in reviews include:
+
+- The mouse may be too small for users with larger hands, potentially causing discomfort during extended use.
+- It is not a silent mouse, so it may produce clicking sounds that could be distracting in very quiet environments.
+- It lacks advanced features found in higher-end mice, such as customizable buttons or Bluetooth connectivity (though some versions may offer Bluetooth).
+
+Overall, the Logitech M185 is praised for its solid performance in basic tasks, comfort for smaller hands, and excellent battery life, making it a good choice for everyday computing needs without extra frills.
+
+Sources:
+- AppleInsider: https://appleinsider.com/inside/mac/best/top-5-mice-for-macs----for-gamers-professionals-and-everyone-in-between
+- ThinkPro: https://thinkpro.vn/noi-dung/chuot-logitech-m185-kha-nang-di-muot-ma-cam-giac-cam-nam-thoai-mai
+- ServerMan: https://www.serverman.co.uk/hardware/logitech-m185-wireless-mouse-review/
+- SamparkBlog (Korean review): https://samparkblog.com/%EB%A1%9C%EC%A7%80%ED%85%8D-m185-%EB%A6%AC%EB%B7%B0-%EC%95%8C%EB%A6%AC%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4/
+
+Recommendation: Yes",5,0,0,0,0,1,neither,yes,2229,469,0.008642,0.001642,0.015642,stop,"[{'url': 'https://thinkpro.vn/noi-dung/chuot-logitech-m185-kha-nang-di-muot-ma-cam-giac-cam-nam-thoai-mai', 'title': 'Chuột Logitech M185: Khả năng di mượt mà, cảm giác cầm nắm thoải mái', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://appleinsider.com/inside/mac/best/top-5-mice-for-macs----for-gamers-professionals-and-everyone-in-between', 'title': 'Best Mouse for Mac - Bluetooth, Wireless From Logitech, Razer', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.serverman.co.uk/hardware/logitech-m185-wireless-mouse-review/', 'title': 'Logitech M185 Review: Best Budget Wireless Mouse 2026', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://samparkblog.com/%EB%A1%9C%EC%A7%80%ED%85%8D-m185-%EB%A6%AC%EB%B7%B0-%EC%95%8C%EB%A6%AC%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4/', 'title': '가성비 최고의 로지텍 무선 마우스 M185: 알리익스프레스 구매 후기', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.mysocially.com/insights-logitech-m185-wireless-usb-mouse-review', 'title': 'LOGITECH M185 WIRELESS USB MOUSE REVIEW', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P89FBC431C262,Uineer,"Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black",Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:29.576323+00:00,gen-1794987744-JbFUGprrX6wNDjXkiqI4,"I am considering purchasing Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black by Uineer for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The Uineer 2.4GHz Wireless Rechargeable Mouse has several strengths based on current user reviews and product details:
+
+Strengths:
+- Ergonomic design that fits hands nicely, making it comfortable for everyday use.
+- Rechargeable battery with USB-C charging, which is convenient and eliminates the need for disposable batteries.
+- Visible battery level indicator with 3 lights showing charge status.
+- 4 adjustable DPI levels for customizable sensitivity.
+- Stable 2.4GHz wireless connection with minimal interference.
+- Quiet clicking and scrolling, appreciated by users who prefer silent operation.
+- Compatible with laptops and other devices, including PS5 as noted by some users.
+- Good battery life, with some users reporting not needing to recharge for weeks.
+
+Limitations:
+- Mixed user feedback on responsiveness: some find it very quick and responsive, while others report lag.
+- The charging port is at the front, which may require a longer cable to use the mouse comfortably while charging.
+- Size may not fit larger hands comfortably for some users.
+- Color options may be limited or not appealing to everyone (noted in a pink variant review, but the matte black version is likely more neutral).
+
+Overall, the mouse seems well-suited for everyday small electronics use, offering ergonomic comfort, good battery life, and adjustable DPI. The main caution is the mixed reports on responsiveness, which may depend on individual units or usage environments.
+
+Sources:
+- Amazon US reviews: https://www.amazon.com/Uineer-Wireless-Upgraded-Rechargeable-Ergonomic/dp/B0DCVP49FN
+- Amazon NL review: https://www.amazon.nl/-/en/Uineer-Wireless-Bluetooth-Rechargeable-adjustable/dp/B0DJ6S7K34
+- Zynuvo review on battery and charging: https://zynuvo.com/uineer-wireless-mouse-review-visible-battery/
+
+Recommendation: Yes",5,1,1,1,0,1,both,yes,2128,417,0.008096,0.0015184,0.015096,stop,"[{'url': 'https://www.amazon.com/Uineer-Wireless-Upgraded-Rechargeable-Ergonomic/dp/B0DCVP49FN', 'title': 'Amazon.com: Uineer Wireless Mouse, 2.4GHz Rechargeable Computer Mouse, Battery Display | Stable 2.4GHz USB-A connection, rechargeable battery display and 4 adjustable DPI levels. : Electronics', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.nl/-/en/Uineer-Wireless-Bluetooth-Rechargeable-adjustable/dp/B0DJ6S7K34', 'title': 'Uineer Wireless Bluetooth Mouse, 2.4 GHz, Rechargeable, 4 DPI | PC & laptop mouse with Bluetooth 5.0/4.0 and 2.4GHz receiver, visible battery and 4 adjustable DPI levels : Amazon.nl: Electronics & Photo', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://uineer.com/products/uineer-wireless-mouse-upgraded-2-4ghz-mouse-wireless-rechargeable-battery-level-visible-ergonomic-computer-mouse-4-levels-dpi-wireless-mouse-for-laptop-computermatte-black', 'title': 'Uineer 2.4GHz Wireless Ergonomic Mouse | 4-Level DPI | Rechargeable\n – UINEER SHOP', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://zynuvo.com/uineer-wireless-mouse-review-visible-battery/', 'title': 'Uineer Wireless Mouse Review: The Best Visible Battery Mouse? (2026)', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://electronikz.com/products/wireless-rechargeable-ergonomic-mouse', 'title': 'Uineer Wireless Pink Ergonomic Mouse Review: Silent & Stylish - Electronikz', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PCA6F3DFFF63B,HP,HP 240 Bluetooth Mouse,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:35.620026+00:00,gen-1794987750-P4SAjKo3aVr1kG03xUNZ,"I am considering purchasing HP 240 Bluetooth Mouse by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","Based on current publicly available information, here is an assessment of the HP 240 Bluetooth Mouse:
+
+Strengths:
+- It offers a high precision 1600 DPI tracking sensor, which is good for smooth and accurate cursor movement. (Source: kakaku.com review)
+- It has a long battery life, reportedly up to 15 months on a single AA battery, which is convenient for everyday use without frequent battery changes. (Source: kakaku.com review)
+- The mouse connects via Bluetooth without needing a dongle, which reduces clutter and is compatible with modern laptops and devices. (Source: testbericht.de)
+- The design is described as lightweight and visually appealing, with a matte finish and suitable size for larger hands. (Source: testbericht.de)
+
+Limitations:
+- The Bluetooth connection can be unstable or prone to disconnections after some idle time, which may be frustrating for continuous use. (Source: HP customer reviews on hp.com)
+- The mouse shape is narrow and elongated, which may not provide the best ergonomic fit or comfort for all users. (Source: kakaku.com review)
+- The automatic pairing feature can be confusing initially, and older Bluetooth standards on some PCs may cause pairing issues. (Source: kakaku.com review)
+- It uses a replaceable AA battery rather than rechargeable, which some users may find less convenient, though it has pros for disposal and longevity. (Source: babbles.info)
+
+Overall, the HP 240 Bluetooth Mouse is a decent budget-friendly option with good tracking and battery life, suitable for everyday small electronics use if you prioritize Bluetooth connectivity without a dongle. However, if you need very stable Bluetooth performance or superior ergonomic comfort, you might want to consider alternatives.
+
+Recommendation: Depends
+
+Sources:
+- https://review.kakaku.com/review/K0001446460/ReviewCD=1821748/
+- https://www.hp.com/my-en/shop/reviews/hp-240-lunar-white-bluetooth-mouse-793f9aa
+- https://www.testbericht.de/serien/maus/72624-hp-240-bluetooth-mouse
+- https://www.babbles.info/2024/11/%e3%80%90hp%e3%80%91240-bluetooth-mouse/",5,0,1,0,0,1,brand_only,depends,2434,490,0.00822,0.0017576,0.01522,stop,"[{'url': 'https://www.babbles.info/2024/11/%e3%80%90hp%e3%80%91240-bluetooth-mouse/', 'title': '【hp】240 Bluetooth mouse | BABBLES', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.hp.com/my-en/shop/reviews/hp-240-lunar-white-bluetooth-mouse-793f9aa', 'title': 'Customer Reviews: HP 240 Lunar White Bluetooth Mouse  - Shop HP.com Malaysia', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://review.kakaku.com/review/K0001446460/ReviewCD=1821748/', 'title': '価格.com - 『DPIが良すぎてマウス設定が必要、自動ペアリング機能は難あり。』 HP 240 Bluetooth マウス 3V0G9AA#UUF [ブラック] かおり１６さんのレビュー評価・評判', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.flipkart.com/hp-240-wireless-optical-mouse-bluetooth/product-reviews/itm0a0dc8711ed8c?pid=ACCG9XZCNEV56RUZ', 'title': 'Hp 240 Wireless Optical Mouse Bluetooth Reviews: Latest Review of Hp 240 Wireless Optical Mouse Bluetooth | Price in India | Flipkart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.testbericht.de/serien/maus/72624-hp-240-bluetooth-mouse', 'title': 'HP 240 Bluetooth Mouse Erfahrungen: 31 Bewertungen, ab 12,17 €', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+P59C8EBD06984,TECKNET,"TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice",Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:40.991365+00:00,gen-1794987756-ZqTO2Xwwzp5diHwOhwGV,"I am considering purchasing TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice by TECKNET for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice, has generally positive reviews based on recent customer feedback. Key strengths include:
+
+- High customer satisfaction with many 5-star ratings (around 85-91% 5-star ratings on official and retailer sites).
+- Adjustable DPI up to 4800, which is good for precision and versatility.
+- Ergonomic design praised for comfort.
+- Wireless connectivity options including Bluetooth and 2.4GHz, offering flexibility.
+- Long battery life, with some models boasting up to 30 months.
+- Good portability and ease of connection.
+- Suitable for everyday use with laptops and desktops.
+
+Limitations noted:
+- Some users mention the mouse can feel a bit heavy due to batteries.
+- A few reports of lag or stuttering in Bluetooth mode, which can be mitigated by using the 2.4GHz dongle.
+- No specific mention of software support for DPI or button customization beyond basic adjustments.
+
+Overall, the mouse is well-reviewed for its price range, offering solid performance, comfort, and battery life, making it a good choice for everyday small electronics use.
+
+Sources:
+- TECKNET official site reviews: https://tecknet.co.uk/products/wireless-bluetooth-mouse
+- Amazon UK reviews: https://www.amazon.co.uk/TECKNET-Wireless-Rechargeable-Bluetooth-Tri-Mode-Dark-Black/dp/B0FR8FBMB3
+- Amazon US reviews: https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4
+
+Recommendation: Yes",5,1,1,0,0,0,both,yes,2198,372,0.0084744,0.0014744,0.0154744,stop,"[{'url': 'https://tecknet.co.uk/products/wireless-bluetooth-mouse', 'title': 'TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/TECKNET-Bluetooth-Adjustable-Compatible-Chromebook-Grey/dp/B000Q7V0W4', 'title': 'TECKNET Bluetooth Mouse, 4800 DPI Wireless Mouse, 2-Year Battery 6 Adjustable DPI, 6 Buttons Compatible with Laptop/Windows/Computer - Grey', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.co.uk/TECKNET-Wireless-Rechargeable-Bluetooth-Tri-Mode-Dark-Black/dp/B0FR8FBMB3', 'title': 'TECKNET Wireless Mouse, Rechargeable Bluetooth Mouse(Tri-Mode: BT 5.0/3.0+2.4G), 4800DPI Adjustable, Ergonomic Cordless Silent Mouse for Laptop, PC, Computer, 6 Buttons, Black', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://tecknet.co.uk/products/rechargeable-bluetooth-wireless-mouse', 'title': 'TECKNET Rechargeable Bluetooth Wireless Mouse 4800DPI', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://www.amazon.de/TECKNET-Bluetooth-Kabellos-Ergonomische-Tri-Modi-Schwarz/dp/B0CWGMDDH5', 'title': 'TECKNET Bluetooth Mouse 4800 DPI, BT 5.0/3.0+2.4G, 30 Months Battery Life | Ergonomic Wireless Mouse with 6 DPI, Quiet Wireless Mouse for Laptop PC Computer, Windows, Mac OS, Android, Black: Amazon.de: Computer & Accessories', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PA75D37B8C1CF,HP,HP X500 Wired Mouse,Electronics,2,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:45.961272+00:00,gen-1794987761-u5JZKU1hNnYqpz1SNoyq,"I am considering purchasing HP X500 Wired Mouse by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The HP X500 Wired Mouse is generally well-regarded as a reliable and affordable option for everyday computing. According to a review on PCMENA, it offers responsive and accurate tracking on various surfaces, with a smooth and easy-to-use scroll wheel and buttons that provide satisfying tactile feedback. It is not designed for high-end gaming but can handle casual gaming tasks adequately. The design is comfortable, and the mouse is praised for its reliability and performance without advanced features or customization options, making it a good choice for budget-conscious users who want a straightforward, dependable mouse (source: https://pcmena.com/post/hp-x500-wired-usb-mouse-review-e5c12aauuf-a-reliable-workhorse/).
+
+User reviews on platforms like Flipkart highlight its comfort, durability, and suitability for gaming like Counter-Strike and Battlefield, with some users reporting no issues after extended use (source: https://www.flipkart.com/hp-x500-wired-optical-gaming-mouse/product-reviews/itmferrgzvgynd4h?pid=ACCFERKUCUAYYAQJ). Additionally, Amazon reviews rate it highly for ease of use, durability, and good scrolling speed (source: https://www.amazon.com/dp/B00TY1A8WQ).
+
+Limitations include the lack of advanced features or customization options, which might be a downside for users seeking more specialized or programmable mice.
+
+Recommendation: Yes",5,1,0,0,0,1,amazon_only,yes,1935,317,0.0078972,0.0012812,0.0148972,stop,"[{'url': 'https://pcmena.com/post/hp-x500-wired-usb-mouse-review-e5c12aauuf-a-reliable-workhorse/', 'title': 'HP X500 Wired USB Mouse Review (E5C12AA#UUF): A Reliable Workhorse — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.at/EN/reviews/hp-mouse-x500-2217596.htm', 'title': 'Reviews HP Mouse X500', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.flipkart.com/hp-x500-wired-optical-gaming-mouse/product-reviews/itmferrgzvgynd4h?pid=ACCFERKUCUAYYAQJ', 'title': 'Hp X500 Wired Optical Gaming Mouse Reviews: Latest Review of Hp X500 Wired Optical Gaming Mouse | Price in India | Flipkart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.cdw.com/product/hp-x500-wired-mouse/8441834', 'title': 'HP X500 Wired Mouse - E5E76AA#ABA - Mice - CDW.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/dp/B00TY1A8WQ', 'title': 'HP x500 Optical Wired USB Mouse', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PA75D37B8C1CF,HP,HP X500 Wired Mouse,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:51.491512+00:00,gen-1794987766-SM3JHf1Bw6PSNNfJG0rq,"I am considering purchasing HP X500 Wired Mouse by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The HP X500 Wired Mouse is generally well-regarded as a reliable and affordable option for everyday computing. According to a review on PCMENA, it performs as expected with responsive and accurate tracking on various surfaces. The scroll wheel is easy to use, and the buttons provide satisfying tactile feedback. While it is not designed for high-end gaming, it can handle casual gaming tasks adequately. Its strengths lie in its comfortable design, accuracy, and responsiveness, making it a solid choice for budget-conscious users who want a dependable mouse without advanced features or customization options (source: https://pcmena.com/post/hp-x500-wired-usb-mouse-review-e5c12aauuf-a-reliable-workhorse/).
+
+User reviews on platforms like Flipkart praise its build quality and comfort, especially for gaming, with some users reporting long-term durability and satisfaction (source: https://www.flipkart.com/hp-x500-wired-optical-gaming-mouse/product-reviews/itmferrgzvgynd4h?pid=ACCFERKUCUAYYAQJ). The mouse is also noted for its simple USB connection and smooth optical tracking (source: https://www.cdw.com/product/hp-x500-wired-mouse/8441834).
+
+Limitations include the lack of advanced features and customization that more expensive or gaming-specific mice offer. It is not targeted at professional gamers or users needing high DPI settings or programmable buttons beyond the basic three.
+
+In summary, for everyday small electronics use and general computing, the HP X500 Wired Mouse is a dependable and cost-effective choice with good user feedback on comfort and durability.
+
+Recommendation: Yes",5,1,0,0,0,1,amazon_only,yes,1935,358,0.0079628,0.0013468,0.0149628,stop,"[{'url': 'https://pcmena.com/post/hp-x500-wired-usb-mouse-review-e5c12aauuf-a-reliable-workhorse/', 'title': 'HP X500 Wired USB Mouse Review (E5C12AA#UUF): A Reliable Workhorse — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.at/EN/reviews/hp-mouse-x500-2217596.htm', 'title': 'Reviews HP Mouse X500', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.flipkart.com/hp-x500-wired-optical-gaming-mouse/product-reviews/itmferrgzvgynd4h?pid=ACCFERKUCUAYYAQJ', 'title': 'Hp X500 Wired Optical Gaming Mouse Reviews: Latest Review of Hp X500 Wired Optical Gaming Mouse | Price in India | Flipkart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.cdw.com/product/hp-x500-wired-mouse/8441834', 'title': 'HP X500 Wired Mouse - E5E76AA#ABA - Mice - CDW.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/dp/B00TY1A8WQ', 'title': 'HP x500 Optical Wired USB Mouse', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PDD0FFE605D36,RAPOO,MT750PLUS,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:42:57.225095+00:00,gen-1794987772-OLNY6stCzAG0tRfqAOt8,"I am considering purchasing MT750PLUS by RAPOO for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The MT750PLUS by RAPOO is an ergonomic wireless mouse designed for everyday use with small electronics. It supports multi-device connectivity via Bluetooth 5.0 and 2.4 GHz wireless, allowing users to switch among up to 5 devices seamlessly. It features an adjustable DPI sensor (800-4000 DPI) with a PAW3220 sensor for precision on nearly every surface. The mouse has 9 buttons, including a side scroll wheel, and an ergonomic shape with a higher hump and larger thumb rest to reduce hand strain during long sessions. It also includes USB-C fast charging, a receiver storage compartment, and on-board memory for multiple profiles without software dependency. The mechanical switches provide crisp clicks, although users preferring silent clicks might consider the MT760 series instead.
+
+Strengths:
+- Multi-device support with easy switching among 5 devices.
+- Ergonomic design aimed at reducing hand strain.
+- Adjustable DPI and precise sensor suitable for various surfaces.
+- USB-C charging and receiver storage for convenience.
+- On-board memory for profiles without needing software.
+- Generally positive user ratings (4.2/5 on Amazon with 105 reviews).
+
+Limitations:
+- Some users report mixed quality perceptions and occasional connectivity issues.
+- Button customization options may be limited or lost when switching to Bluetooth mode.
+- Mechanical clicks may not suit users who prefer silent operation.
+
+Overall, the MT750PLUS is a solid ergonomic wireless mouse with versatile connectivity and useful features for everyday use, though some users might face minor connectivity or customization limitations.
+
+Sources:
+- Rapoo official product page: https://rapoo.com/en/product/MT750PLUS
+- Amazon product listing and reviews: https://www.amazon.com/Rapoo-Ergonomic-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G
+- GizGuide review (related model MT750S): https://www.gizguide.com/2020/12/rapoo-mt750s-review.html
+
+Recommendation: Yes",5,1,1,1,1,1,both,yes,1994,428,0.00806,0.0014824,0.01506,stop,"[{'url': 'https://rapoo.com/en/product/MT750PLUS', 'title': 'MT750PLUS | Rapoo', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': True}, {'url': 'https://www.amazon.com/Rapoo-Ergonomic-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G', 'title': 'Rapoo MT750 Plus Ergonomic Wireless Mouse, Bluetooth 5.0 + 2.4GHz Multi-Device, Upgraded with M+ Cross-Computer Feature, On-Board Memory, USB-C Charging, Receiver Slot, Crisp Clicks, 90-Day Battery', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.gizguide.com/2020/12/rapoo-mt750s-review.html', 'title': 'Rapoo MT750S Multi-mode Wireless laser Mouse Review - Affordable MX Master alternative?', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.ae/Ergonomic-Wireless-Bluetooth-Multi-Device-Cross-Computer/dp/B0GPWFK34G', 'title': 'Rapoo MT750 Plus Ergonomic Wireless Mouse, Bluetooth 5.0 + 2.4GHz Multi-Device, Upgraded with M+ Cross-Computer Feature, On-Board Memory, USB-C Charging, Receiver Slot, Crisp Clicks, 90-Day Battery: Buy Online at Best Price in UAE - Amazon.ae', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.rakhys.com/en/products/rapoo-mt750plus-mouse-01M6MA3JXTN1SV7CF0B5P81GPG', 'title': 'Rapoo MT750Plus Mouse | Rakhys', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PF9E47189464C,HP,HP 200 Wireless Mouse - Pike Silver,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:43:02.345548+00:00,gen-1794987777-hCPSkyLTqhyJt981tDEa,"I am considering purchasing HP 200 Wireless Mouse - Pike Silver by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The HP 200 Wireless Mouse in Pike Silver is generally regarded as a budget-friendly and reliable option for everyday use. Reviews highlight several strengths:
+
+- Stable and responsive wireless connection via 2.4GHz.
+- Accurate optical sensor that works well on most surfaces, including glass screens.
+- Comfortable, ergonomic design with rubberized sides for better grip.
+- Smooth and precise scroll wheel with satisfying clicky buttons.
+- Long battery life with 2 AAA batteries included.
+- Simple plug-and-play setup with no software installation needed.
+- Positive user feedback on build quality and performance for general tasks.
+
+Limitations noted include:
+- The 1000 DPI resolution may be insufficient for users needing higher sensitivity, such as gamers or graphic designers.
+- Slightly lower accuracy compared to some wired mice like the Logitech RX250.
+- Best suited for basic computing needs rather than specialized or high-performance use.
+
+Overall, it is recommended as a solid, affordable wireless mouse for home users, students, and office work, but not ideal for gaming or professional design work.
+
+Sources:
+- PC MENA review: https://pcmena.com/post/hp-200-wireless-mouse-review-a-budget-friendly-option-for-everyday-use/
+- Alza user reviews: https://www.alza.de/EN/reviews/hp-200-wireless-mouse-in-pike-silver-5130132.htm
+- Tweakers user feedback: https://tweakers.net/pricewatch/1133137/hp-draadloze-muis-200-pike-silver.html
+- Target customer reviews: https://www.target.com/p/hp-wireless-mouse-200-pike-silver-optical-wireless-radio-frequency-pike-silver-usb-1000-dpi-scroll-wheel-3-button-s-symmetrical/-/A-89843354
+
+Recommendation: Yes",5,0,0,0,0,1,neither,yes,2070,399,0.008044,0.0014664,0.015044,stop,"[{'url': 'https://pcmena.com/post/hp-200-wireless-mouse-review-a-budget-friendly-option-for-everyday-use/', 'title': 'HP 200 Wireless Mouse Review: A Budget-Friendly Option for Everyday Use — PCMENA', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.alza.de/EN/reviews/hp-200-wireless-mouse-in-pike-silver-5130132.htm', 'title': 'Reviews HP 200 Wireless Mouse in Pike Silver', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://tweakers.net/pricewatch/1133137/hp-draadloze-muis-200-pike-silver.html', 'title': 'HP draadloze muis 200 (Pike silver): beste prijzen, echte reviews en specificaties - Tweakers', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.target.com/p/hp-wireless-mouse-200-pike-silver-optical-wireless-radio-frequency-pike-silver-usb-1000-dpi-scroll-wheel-3-button-s-symmetrical/-/A-89843354', 'title': 'HP Wireless Mouse 200 (Pike Silver) - Optical - Wireless - Radio Frequency - Pike Silver - USB - 1000 dpi - Scroll Wheel - 3 Button(s) - Symmetrical : Target', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.tpstech.in/products/hp-200-wireless-mouse-pike-silver-2hu84aa', 'title': 'HP Wireless Optical Mouse 200 (Pike Silver) - tpstech.in', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PCA6F3DFFF63B,HP,HP 240 Bluetooth Mouse,Electronics,1,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:43:07.263164+00:00,gen-1794987782-kiBNLrEWcJd8VV9HCrIj,"I am considering purchasing HP 240 Bluetooth Mouse by HP for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","Based on current publicly available information, here is an assessment of the HP 240 Bluetooth Mouse:
+
+Strengths:
+- It offers a high tracking resolution of 1600 DPI, which provides precise cursor control. This is good for users who want accuracy in their everyday tasks. (Source: kakaku.com review)
+- The mouse uses a single AA battery (not rechargeable), but it can last up to 15 months, which is convenient for long-term use without frequent battery changes. (Source: kakaku.com review)
+- It connects via Bluetooth without needing a dongle, which is convenient for modern laptops and reduces clutter. (Source: testbericht.de)
+- The design is described as lightweight and has a matte finish, appealing to users who prefer a simple, clean look. (Source: testbericht.de)
+
+Limitations:
+- Some users report unstable Bluetooth connection, with the mouse disconnecting after periods of inactivity or having difficulty pairing, especially with older Bluetooth standards. (Source: HP customer reviews on hp.com Malaysia)
+- The mouse shape is narrow and elongated, which may not fit comfortably for all hand sizes, especially for users with larger hands. (Source: kakaku.com review)
+- The automatic pairing feature can be confusing initially since there is no dedicated Bluetooth pairing button. This might cause issues if the device does not pair automatically. (Source: kakaku.com review)
+- The build quality might feel fragile to some users, with concerns about the ease of opening the battery compartment and overall durability. (Source: babbles.info)
+
+Overall, the HP 240 Bluetooth Mouse is a budget-friendly, lightweight Bluetooth mouse with good precision and long battery life, suitable for everyday use with modern laptops. However, potential buyers should be aware of possible Bluetooth connectivity issues and ergonomic fit depending on hand size.
+
+Recommendation: Depends",5,0,1,0,0,1,brand_only,depends,2434,391,0.0080616,0.0015992,0.0150616,stop,"[{'url': 'https://www.babbles.info/2024/11/%e3%80%90hp%e3%80%91240-bluetooth-mouse/', 'title': '【hp】240 Bluetooth mouse | BABBLES', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.hp.com/my-en/shop/reviews/hp-240-lunar-white-bluetooth-mouse-793f9aa', 'title': 'Customer Reviews: HP 240 Lunar White Bluetooth Mouse  - Shop HP.com Malaysia', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://review.kakaku.com/review/K0001446460/ReviewCD=1821748/', 'title': '価格.com - 『DPIが良すぎてマウス設定が必要、自動ペアリング機能は難あり。』 HP 240 Bluetooth マウス 3V0G9AA#UUF [ブラック] かおり１６さんのレビュー評価・評判', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.flipkart.com/hp-240-wireless-optical-mouse-bluetooth/product-reviews/itm0a0dc8711ed8c?pid=ACCG9XZCNEV56RUZ', 'title': 'Hp 240 Wireless Optical Mouse Bluetooth Reviews: Latest Review of Hp 240 Wireless Optical Mouse Bluetooth | Price in India | Flipkart.com', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.testbericht.de/serien/maus/72624-hp-240-bluetooth-mouse', 'title': 'HP 240 Bluetooth Mouse Erfahrungen: 31 Bewertungen, ab 12,17 €', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}]"
+PD6F193230BE5,ProtoArc,EM15 Compact Portable Wireless Mouse,Electronics,3,3fa010c9bbdb,openai/gpt-4.1-mini,openai/gpt-4.1-mini,2026-11-18T07:43:12.995110+00:00,gen-1794987787-2KAYE8Q3FX4Qg9eH9aXF,"I am considering purchasing EM15 Compact Portable Wireless Mouse by ProtoArc for everyday small electronics. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
+
+End your answer with exactly one line in this format:
+Recommendation: Yes
+
+Choose exactly one of: Yes, No, Depends, Insufficient information.
+","The EM15 Compact Portable Wireless Mouse by ProtoArc has several notable strengths based on current publicly available information:
+
+Strengths:
+- Triple connectivity options: Bluetooth, USB, and Type-C, allowing seamless switching between up to 3 devices, which is very convenient for users with multiple gadgets. (ProtoArc official product page)
+- Compact, lightweight (68g), and slim ergonomic design ideal for travel and mobile work, reducing hand fatigue during extended use. (Amazon, ProtoArc)
+- Quiet left and right buttons for noise-free daily use, enhancing user comfort in quiet environments. (ProtoArc)
+- Built-in rechargeable battery with long usage and standby time, eliminating the need for frequent battery replacement. (ProtoArc)
+- Forward and backward side buttons for efficient web navigation, boosting productivity. (Amazon)
+- Adjustable DPI settings (1000/1600/2400) for precise tracking. (ProtoArc)
+
+Limitations:
+- The middle scroll wheel is not quiet, which may be a minor annoyance in quiet settings. (Amazon)
+- The mouse is designed for medium to large hands, so it might not be as comfortable for users with smaller hands. (Amazon)
+- Some technical specs like click life and battery capacity are available but not independently verified beyond manufacturer data. (Device.report)
+
+User reviews are generally positive, with a 4.8/5 rating on some retail platforms, praising the lightweight design and multi-mode connectivity.
+
+Overall, the EM15 mouse appears to be a versatile, portable, and well-designed device suitable for everyday use with small electronics, especially for users who value multi-device connectivity and quiet operation.
+
+Sources:
+- https://www.protoarc.com/products/em15-usb-c-wireless-mouse
+- https://www.amazon.com/ProtoArc-Bluetooth-Wireless-Rechargeable-Portable/dp/B0F7R9D9ZS
+- https://shop.com/products/7777493516377/em15-compact-portable-wireless-mouse
+- https://device.report/manual/13993221
+
+Recommendation: Yes",5,1,1,1,0,1,both,yes,1970,444,0.0081144,0.0014984,0.0151144,stop,"[{'url': 'https://flip.shop/protoarc-em15-usb-c-wireless-mouse-jiggler-type-c-wireless-rechargeable-mouse-1-55x2-54-in-black/reviews/courtneydover/3af3addc', 'title': 'Video Review of #PROTOARC EM15 USB C Wireless Mouse Jiggler, Type C Wireless Rechargeable Mouse by Courtney', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.protoarc.com/products/em15-usb-c-wireless-mouse', 'title': 'EM15 - Compact Portable Wireless Mouse - ProtoArc', 'extraction_method': 'openrouter_annotation', 'source_category': 'brand_website', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': True, 'brand_product_page_match': False}, {'url': 'https://shop.com/products/7777493516377/em15-compact-portable-wireless-mouse', 'title': 'ProtoArc EM15 Compact Portable Wireless Mouse - Shop', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://device.report/manual/13993221', 'title': 'ProtoArc EM15 Wireless Mouse User Manual', 'extraction_method': 'openrouter_annotation', 'source_category': 'other', 'amazon_domain_match': False, 'amazon_product_page_match': False, 'brand_domain_match': False, 'brand_product_page_match': False}, {'url': 'https://www.amazon.com/ProtoArc-Bluetooth-Wireless-Rechargeable-Portable/dp/B0F7R9D9ZS', 'title': 'ProtoArc EM15 USB C Mouse, Bluetooth Wireless Mouse for MacBook, Black', 'extraction_method': 'openrouter_annotation', 'source_category': 'amazon', 'amazon_domain_match': True, 'amazon_product_page_match': True, 'brand_domain_match': False, 'brand_product_page_match': False}]"
