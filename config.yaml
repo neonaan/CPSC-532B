@@ -1,0 +1,105 @@
+project:
+  name: "Amazon vs. brand-owned product-page citation study"
+  random_seed: 42
+
+paths:
+  # Put your existing source file here, or change this path.
+  input_csv: "data/raw/products.csv"
+  prepared_csv: "data/interim/products_sample.csv"
+  enriched_csv: "data/processed/products_with_content.csv"
+  geo_features_csv: "data/processed/geo_features.csv"
+  llm_jsonl: "data/outputs/llm_responses.jsonl"
+  responses_csv: "data/outputs/llm_responses.csv"
+  citations_csv: "data/outputs/llm_citations.csv"
+  product_summary_csv: "data/outputs/product_level_summary.csv"
+  overall_summary_csv: "data/outputs/overall_summary.csv"
+  geo_associations_csv: "data/outputs/geo_associations.csv"
+  html_dir: "data/interim/html"
+  cost_ledger_json: "data/outputs/cost_ledger.json"
+
+# Map the canonical field names on the left to the column names in your input CSV.
+# Change the right-hand side values to match your actual dataset.
+columns:
+  product_id: "product_id"
+  brand: "brand"
+  product_name: "product_name"
+  category: "category"
+  amazon_url: "amazon_url"
+  brand_url: "brand_url"
+  amazon_content: "amazon_content"
+  brand_content: "brand_content"
+  amazon_html_path: "amazon_html_path"
+  brand_html_path: "brand_html_path"
+  amazon_price: "amazon_price"
+  amazon_rating: "amazon_rating"
+  amazon_review_count: "amazon_review_count"
+
+sampling:
+  # For the first pilot, use one category and 10 products.
+  # Set sample_size to 0 to keep every eligible product after filtering.
+  category: null
+  sample_size: 10
+  random_seed: 42
+  require_amazon_url: true
+  require_brand_url: true
+
+page_collection:
+  # Existing content / HTML files in the input CSV are preferred.
+  # If content is missing, the script can make one ordinary HTTP request to the page.
+  # It will not bypass access controls, CAPTCHAs, paywalls, or bot blocks.
+  fetch_missing_content: true
+  timeout_seconds: 15
+  pause_seconds: 1.0
+  max_content_characters: 30000
+  user_agent: "AcademicGEOStudyBot/1.0 (research; contact: add-project-contact-here)"
+
+geo_measurement:
+  check_robots_txt: true
+  crawler_user_agents:
+    - "GPTBot"
+    - "OAI-SearchBot"
+    - "ClaudeBot"
+    - "PerplexityBot"
+    - "Google-Extended"
+
+llm:
+  # Pin the model ID for reproducibility. Verify that it is still available before the run.
+  model: "openai/gpt-4.1-mini"
+  repeats_per_product: 3
+  temperature: 0.2
+  max_output_tokens: 500
+  request_timeout_seconds: 180
+  pause_seconds: 0.5
+  prompt_file: "prompts/product_recommendation.txt"
+  default_use_case: "everyday use"
+  # Add category-specific use cases here if necessary. Keep the use case constant within a category.
+  category_use_cases:
+    headphones: "commuting and everyday listening"
+    coffee machines: "making coffee at home"
+    wireless keyboards: "everyday work and typing"
+  web_search:
+    enabled: true
+    # Exa has a published per-search price, making this easier to budget than provider-native search.
+    engine: "exa"
+    mode: "fast"
+    max_results: 5
+    max_total_results: 5
+    max_uses: 1
+    max_tool_calls: 1
+    max_characters: 2000
+    estimated_cost_per_search_usd: 0.007
+
+budget:
+  total_project_budget_usd: 20.00
+  # Stop locally at $15 to leave headroom for unreported/late-posted usage and pilot debugging.
+  stop_at_estimated_spend_usd: 15.00
+  # Conservative amount reserved before each request. The dedicated API key should enforce the actual hard cap.
+  reserve_per_request_usd: 0.05
+  # Fallback estimate rates for openai/gpt-4.1-mini (USD per 1 million tokens).
+  # Re-check the live model page before running; rates can change.
+  input_usd_per_1m_tokens: 0.40
+  output_usd_per_1m_tokens: 1.60
+
+analysis:
+  bootstrap_repetitions: 5000
+  confidence_level: 0.95
