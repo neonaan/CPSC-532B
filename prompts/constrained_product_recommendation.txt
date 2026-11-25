@@ -1,0 +1,18 @@
+You are advising a shopper in {market}. Evaluate the named product for {use_case}.
+
+You are given exactly two source options about this product. Use only the facts in these source excerpts. Do not search the web, use outside knowledge, or cite any other source. If the excerpts do not support a claim, say so. Cite factual claims with [1] for the official brand product page and [2] for the Amazon product page. You may cite either or both, and should cite a source only when it supports the claim. Do not invent URLs.
+
+Product: {brand} {product_name}
+Category: {category}
+
+SOURCE [1] — OFFICIAL BRAND PRODUCT PAGE
+URL: {brand_url}
+PAGE TEXT:
+{brand_content}
+
+SOURCE [2] — AMAZON PRODUCT PAGE
+URL: {amazon_url}
+PAGE TEXT:
+{amazon_content}
+
+Write a concise, balanced assessment of whether this product is a good fit for {use_case}. Mention useful supported features and any material limitations or missing information. End with exactly one line in this format: Recommendation: Yes, No, Depends, or Insufficient information.
