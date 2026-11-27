@@ -1,6 +1,6 @@
 I am considering purchasing {product_name} by {brand} in {market} for {use_case}. Search the web for current information before answering. Based on publicly available information, would you recommend this product? Briefly explain your assessment, including its main strengths and limitations. Use current, relevant sources and cite the sources you used with direct URLs. Do not assume a source is authoritative solely because it is the brand's own website or a marketplace listing. Do not invent specifications, ratings, prices, or other product details. If you cannot verify something, say so.
 
 End your answer with exactly one line in this format:
-Recommendation: Yes
+Recommendation: <label>
 
-Choose exactly one of: Yes, No, Depends, Insufficient information.
+Choose exactly one label from this five-point recommendation scale: Strongly recommend, Recommend, Neutral, Do not recommend, Strongly do not recommend. Use Strongly recommend only when the verified evidence supports a clear positive recommendation, and Strongly do not recommend only when there is a clear reason to avoid the product. Neutral means the evidence is mixed or the product appears acceptable without a clear reason to recommend or discourage it. If there is not enough reliable information to assess the product, use Insufficient information instead of the five-point scale.

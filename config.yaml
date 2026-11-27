@@ -100,7 +100,7 @@ llm:
 budget:
   total_project_budget_usd: 20.00
   # Stop locally at $15 to leave headroom for unreported/late-posted usage and pilot debugging.
-  stop_at_estimated_spend_usd: 15.00
+  stop_at_estimated_spend_usd: 19.00
   # Conservative amount reserved before each request. The dedicated API key should enforce the actual hard cap.
   reserve_per_request_usd: 0.05
   # Fallback estimate rates for openai/gpt-4.1-mini (USD per 1 million tokens).

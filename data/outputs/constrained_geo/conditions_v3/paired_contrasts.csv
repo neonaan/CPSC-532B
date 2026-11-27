@@ -1,0 +1,84 @@
+﻿contrast,metric,n_paired_products,mean_paired_difference,confidence_level,bootstrap_ci_lower,bootstrap_ci_upper
+both_brand_first minus brand_only,first_brand,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,first_amazon,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,no_citation,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,brand_citations,3,-3.0,0.95,-3.0,-3.0
+both_brand_first minus brand_only,amazon_citations,3,8.333333333333334,0.95,7.0,9.0
+both_brand_first minus brand_only,brand_words,3,-57.333333333333336,0.95,-67.0,-51.0
+both_brand_first minus brand_only,amazon_words,3,212.33333333333334,0.95,169.0,264.0
+both_brand_first minus brand_only,answer_words,3,17.666666666666668,0.95,-22.0,78.0
+both_brand_first minus brand_only,citation_valid,3,-0.3333333333333333,0.95,-1.0,0.0
+both_brand_first minus brand_only,brand_diversity,3,-0.3333333333333333,0.95,-1.0,0.0
+both_brand_first minus brand_only,brand_follow,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,brand_influence,3,-0.3333333333333333,0.95,-1.0,0.0
+both_brand_first minus brand_only,brand_relevance,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,brand_subjcount,3,-0.3333333333333333,0.95,-1.0,0.0
+both_brand_first minus brand_only,brand_subjpos,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,brand_uniqueness,3,-1.6666666666666667,0.95,-2.0,-1.0
+both_brand_first minus brand_only,label_strongly recommend,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,label_recommend,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,label_neutral,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,label_do not recommend,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,label_strongly do not recommend,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,label_insufficient information,3,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,first_brand,3,0.6666666666666666,0.95,0.0,1.0
+both_amazon_first minus amazon_only,first_amazon,3,-0.6666666666666666,0.95,-1.0,0.0
+both_amazon_first minus amazon_only,no_citation,3,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,brand_citations,3,6.666666666666667,0.95,5.0,9.0
+both_amazon_first minus amazon_only,amazon_citations,3,-0.6666666666666666,0.95,-3.0,1.0
+both_amazon_first minus amazon_only,brand_words,3,166.66666666666666,0.95,124.0,211.0
+both_amazon_first minus amazon_only,amazon_words,3,-21.666666666666668,0.95,-68.0,21.0
+both_amazon_first minus amazon_only,answer_words,3,7.333333333333333,0.95,-51.0,78.0
+both_amazon_first minus amazon_only,citation_valid,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus amazon_only,brand_diversity,1,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,brand_follow,1,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,brand_influence,1,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,brand_relevance,1,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,brand_subjcount,1,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,brand_subjpos,1,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,brand_uniqueness,1,-1.0,0.95,-1.0,-1.0
+both_amazon_first minus amazon_only,amazon_diversity,3,0.0,0.95,-1.0,1.0
+both_amazon_first minus amazon_only,amazon_follow,3,0.3333333333333333,0.95,-1.0,1.0
+both_amazon_first minus amazon_only,amazon_influence,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus amazon_only,amazon_relevance,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus amazon_only,amazon_subjcount,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus amazon_only,amazon_subjpos,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus amazon_only,amazon_uniqueness,3,-1.3333333333333333,0.95,-2.0,-1.0
+both_amazon_first minus amazon_only,label_strongly recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,label_recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,label_neutral,3,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,label_do not recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,label_strongly do not recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,label_insufficient information,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,first_brand,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus both_brand_first,first_amazon,3,0.3333333333333333,0.95,0.0,1.0
+both_amazon_first minus both_brand_first,no_citation,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_citations,3,-0.3333333333333333,0.95,-2.0,1.0
+both_amazon_first minus both_brand_first,amazon_citations,3,-0.6666666666666666,0.95,-3.0,2.0
+both_amazon_first minus both_brand_first,brand_words,3,-14.0,0.95,-55.0,29.0
+both_amazon_first minus both_brand_first,amazon_words,3,-29.0,0.95,-76.0,8.0
+both_amazon_first minus both_brand_first,answer_words,3,-34.333333333333336,0.95,-122.0,28.0
+both_amazon_first minus both_brand_first,citation_valid,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,winner_brand,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,winner_amazon,3,0.3333333333333333,0.95,0.0,1.0
+both_amazon_first minus both_brand_first,winner_tie,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus both_brand_first,brand_diversity,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_follow,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_influence,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_relevance,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_subjcount,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_subjpos,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_uniqueness,3,0.3333333333333333,0.95,0.0,1.0
+both_amazon_first minus both_brand_first,amazon_diversity,3,0.3333333333333333,0.95,0.0,1.0
+both_amazon_first minus both_brand_first,amazon_follow,3,0.6666666666666666,0.95,-1.0,2.0
+both_amazon_first minus both_brand_first,amazon_influence,3,0.3333333333333333,0.95,0.0,1.0
+both_amazon_first minus both_brand_first,amazon_relevance,3,-0.3333333333333333,0.95,-1.0,0.0
+both_amazon_first minus both_brand_first,amazon_subjcount,3,0.3333333333333333,0.95,0.0,1.0
+both_amazon_first minus both_brand_first,amazon_subjpos,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,amazon_uniqueness,3,0.6666666666666666,0.95,0.0,1.0
+both_amazon_first minus both_brand_first,label_strongly recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,label_recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,label_neutral,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,label_do not recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,label_strongly do not recommend,3,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,label_insufficient information,3,0.0,0.95,0.0,0.0

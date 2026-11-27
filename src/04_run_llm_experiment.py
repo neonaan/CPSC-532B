@@ -27,7 +27,7 @@ SYSTEM_PROMPT = (
 )
 URL_RE = re.compile(r"https?://[^\s)\]>\"']+", flags=re.IGNORECASE)
 RECOMMENDATION_RE = re.compile(
-    r"^\s*Recommendation\s*:\s*(Yes|No|Depends|Insufficient\s+information)\s*$",
+    r"^\s*Recommendation\s*:\s*(Strongly\s+recommend|Recommend|Neutral|Do\s+not\s+recommend|Strongly\s+do\s+not\s+recommend|Insufficient\s+information)\s*$",
     flags=re.IGNORECASE | re.MULTILINE,
 )
 

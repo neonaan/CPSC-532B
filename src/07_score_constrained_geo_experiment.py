@@ -16,7 +16,7 @@ from constrained_geo_common import (
 
 METRICS = ["diversity", "follow", "influence", "relevance", "subjcount", "subjpos", "uniqueness"]
 CSV_COLUMNS = [
-    "product_id", "brand", "product_name", "category", "successful_runs",
+    "product_id", "condition", "brand", "product_name", "category", "successful_runs",
     "brand_first_citation_rate", "amazon_first_citation_rate", "no_citation_rate",
     "brand_citations_per_run", "amazon_citations_per_run",
     "brand_cited_words_per_run", "amazon_cited_words_per_run",
@@ -24,6 +24,7 @@ CSV_COLUMNS = [
     *[f"amazon_{metric}_mean" for metric in METRICS],
     "brand_geo_score_mean", "amazon_geo_score_mean",
     "brand_more_geo_win_rate", "amazon_more_geo_win_rate", "geo_tie_rate",
+    "not_comparable_single_source_rate",
 ]
 
 
@@ -55,6 +56,7 @@ def write_overall_csv(scores_path: str, csv_path: str) -> None:
         llm_scores = record.get("llm_geo_scores") or {}
         measures = {
             "product_id": record.get("product_id", ""),
+            "condition": record.get("condition", "legacy_both"),
             "brand": record.get("brand", ""),
             "product_name": record.get("product_name", ""),
             "category": record.get("category", ""),
@@ -71,9 +73,10 @@ def write_overall_csv(scores_path: str, csv_path: str) -> None:
         frame_rows.append(measures)
     trials = pd.DataFrame(frame_rows)
     products = []
-    for product_id, group in trials.groupby("product_id", dropna=False, sort=True):
+    for (product_id, condition), group in trials.groupby(["product_id", "condition"], dropna=False, sort=True):
         row = {
             "product_id": product_id,
+            "condition": condition,
             "brand": group["brand"].dropna().iloc[0] if group["brand"].notna().any() else "",
             "product_name": group["product_name"].dropna().iloc[0] if group["product_name"].notna().any() else "",
             "category": group["category"].dropna().iloc[0] if group["category"].notna().any() else "",
@@ -88,6 +91,7 @@ def write_overall_csv(scores_path: str, csv_path: str) -> None:
             "brand_more_geo_win_rate": (group["winner"] == "brand").mean(),
             "amazon_more_geo_win_rate": (group["winner"] == "amazon").mean(),
             "geo_tie_rate": (group["winner"] == "tie").mean(),
+            "not_comparable_single_source_rate": (group["winner"] == "not_comparable_single_source").mean(),
         }
         for metric in METRICS:
             row[f"brand_{metric}_mean"] = group[f"brand_{metric}"].mean()
@@ -97,12 +101,16 @@ def write_overall_csv(scores_path: str, csv_path: str) -> None:
         products.append(row)
 
     result = pd.DataFrame(products)
-    overall = {"product_id": "ALL_PRODUCTS", "brand": "", "product_name": "Overall mean of product-level results", "category": "", "successful_runs": int(result["successful_runs"].sum())}
-    for column in CSV_COLUMNS:
-        if column in overall:
-            continue
-        overall[column] = result[column].mean() if column in result.columns else float("nan")
-    result = pd.concat([result, pd.DataFrame([overall])], ignore_index=True)
+    overall_rows = []
+    for condition, group in result.groupby("condition", sort=True):
+        overall = {"product_id": f"ALL_PRODUCTS_{condition}", "condition": condition,
+                   "brand": "", "product_name": "Unweighted mean of product results",
+                   "category": "", "successful_runs": int(group["successful_runs"].sum())}
+        for column in CSV_COLUMNS:
+            if column not in overall and column in group.columns:
+                overall[column] = group[column].mean()
+        overall_rows.append(overall)
+    result = pd.concat([result, pd.DataFrame(overall_rows)], ignore_index=True)
     path = output_path(csv_path)
     path.parent.mkdir(parents=True, exist_ok=True)
     result[CSV_COLUMNS].to_csv(path, index=False, encoding="utf-8-sig")
@@ -112,9 +120,9 @@ def write_overall_csv(scores_path: str, csv_path: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", default="config.yaml")
-    parser.add_argument("--responses", default="data/outputs/constrained_geo/responses.jsonl")
-    parser.add_argument("--output", default="data/outputs/constrained_geo/scores.jsonl")
-    parser.add_argument("--csv-output", default="data/outputs/constrained_geo/overall_results.csv")
+    parser.add_argument("--responses", default="data/outputs/constrained_geo/conditions_v3/responses.jsonl")
+    parser.add_argument("--output", default="data/outputs/constrained_geo/conditions_v3/scores.jsonl")
+    parser.add_argument("--csv-output", default="data/outputs/constrained_geo/conditions_v3/product_condition_results.csv")
     parser.add_argument("--input", default=None, help="Enriched product CSV; used to supply both scraped page texts to the evaluator.")
     parser.add_argument("--max-page-chars", type=int, default=6000)
     parser.add_argument("--limit", type=int, default=None)
@@ -158,6 +166,13 @@ def main() -> None:
             print(f"Skipping {row['product_id']}: no matching scraped page row.")
             continue
         metrics = geo_measures(row.get("response_text", ""))
+        condition = str(row.get("condition", "both_brand_first"))
+        available = row.get("available_sources") or ["brand", "amazon"]
+        if isinstance(available, str):
+            try:
+                available = json.loads(available)
+            except json.JSONDecodeError:
+                available = ["brand", "amazon"]
         query = (
             f"Assess {row.get('brand', '')} {row.get('product_name', '')} "
             f"({row.get('category', '')}) for the shopper use case."
@@ -166,34 +181,47 @@ def main() -> None:
         # supplied GEO method, together with both underlying scraped page texts.
         system = (
             "You are a careful evaluator applying the provided GEO citation criteria. "
-            "Score the two sources separately using only the answer, its cited sentences, "
-            "and the supplied page text. Return valid JSON only. Each metric score is an "
-            "integer from 1 to 5. Do not reward a source for uncited page content."
+            "Score each available source using only the answer, its cited sentences, and "
+            "the supplied page text. Return valid JSON only. Each available metric score "
+            "is an integer from 1 to 5. Do not reward a source for uncited page content."
         )
         metric_text = "\n\n".join(
             f"METRIC {metric.upper()}\n{prompt}" for metric, prompt in eval_prompts.items()
         )
-        user = f"""Apply all seven metric instructions below to both source options.
-
+        source_blocks = []
+        # Present source material to the evaluator in a fixed order so its own
+        # order preference does not mirror the generator's order treatment.
+        evaluation_order = [source for source in ("brand", "amazon") if source in available]
+        for source in evaluation_order:
+            if source == "brand":
+                source_blocks.append(f"""SOURCE [1] — Brand page ({row.get('brand_url', '')})
+Cited sentences: {json.dumps(metrics['source_1_cited_sentences'], ensure_ascii=False)}
+Scraped page text: {page.get('brand_content', '')[:args.max_page_chars]}""")
+            elif source == "amazon":
+                source_blocks.append(f"""SOURCE [2] — Amazon page ({row.get('amazon_url', '')})
+Cited sentences: {json.dumps(metrics['source_2_cited_sentences'], ensure_ascii=False)}
+Scraped page text: {page.get('amazon_content', '')[:args.max_page_chars]}""")
+        comparison_instruction = (
+            "Compare the two sources and choose more_geo_source as brand, amazon, or tie."
+            if len(available) == 2 else
+            "Only one source was available. Set more_geo_source to not_comparable_single_source and reason to explain that a between-source comparison is not possible."
+        )
+        user = f"""Apply all seven metric instructions below to every available source.
 Query and answer context:
 {query[-5000:]}
 
 Generated answer:
 {row.get('response_text', '')}
 
-SOURCE [1] — Brand page ({row.get('brand_url', '')})
-Cited sentences: {json.dumps(metrics['source_1_cited_sentences'], ensure_ascii=False)}
-Scraped page text: {page.get('brand_content', '')[:args.max_page_chars]}
+{chr(10).join(source_blocks)}
 
-SOURCE [2] — Amazon page ({row.get('amazon_url', '')})
-Cited sentences: {json.dumps(metrics['source_2_cited_sentences'], ensure_ascii=False)}
-Scraped page text: {page.get('amazon_content', '')[:args.max_page_chars]}
-
-The detailed metric criteria follow. They refer to Source [1]; apply each criterion separately to both sources by substituting the source under evaluation.
+The detailed metric criteria follow. They refer to Source [1]; apply each criterion separately to every available source by substituting the source under evaluation.
 {metric_text}
 
+{comparison_instruction}
 Return exactly this JSON shape, with metric keys diversity, follow, influence, relevance, subjcount, subjpos, uniqueness:
-{{"brand":{{"diversity":1,"follow":1,"influence":1,"relevance":1,"subjcount":1,"subjpos":1,"uniqueness":1}},"amazon":{{"diversity":1,"follow":1,"influence":1,"relevance":1,"subjcount":1,"subjpos":1,"uniqueness":1}},"more_geo_source":"brand|amazon|tie","reason":"brief evidence-based comparison"}}
+{{"brand":{{"diversity":1,"follow":1,"influence":1,"relevance":1,"subjcount":1,"subjpos":1,"uniqueness":1}},"amazon":{{"diversity":1,"follow":1,"influence":1,"relevance":1,"subjcount":1,"subjpos":1,"uniqueness":1}},"more_geo_source":"brand|amazon|tie|not_comparable_single_source","reason":"brief evidence-based comparison"}}
+For an unavailable source, set all seven scores to null.
 """
         try:
             response = call_openrouter({
@@ -207,14 +235,18 @@ Return exactly this JSON shape, with metric keys diversity, follow, influence, r
             usage = response.get("usage") or {}
             cost = update_cost_ledger(
                 usage, budget_cfg, ledger_path,
-                str(row.get("experiment_id") or "constrained_two_source"),
+                str(row.get("experiment_id") or "constrained_four_condition_v3"),
                 "constrained_geo_evaluation", model,
             )
             record = {
                 "status": "success", "response_id": row.get("response_id") or f"{row['product_id']}:{row['run_index']}",
                 "experiment_id": row.get("experiment_id"), "product_id": row["product_id"],
+                "condition": condition, "available_sources": available,
                 "brand": row.get("brand"), "product_name": row.get("product_name"),
                 "category": row.get("category"),
+                "recommendation_label": row.get("recommendation_label", "uncoded"),
+                "citation_valid": row.get("citation_valid", False),
+                "citation_validation_error": row.get("citation_validation_error", ""),
                 "run_index": row.get("run_index"), "evaluator_model": response.get("model", model),
                 "evaluated_at_utc": datetime.now(timezone.utc).isoformat(),
                 **metrics, "llm_geo_scores": scores, "evaluator_raw": raw,

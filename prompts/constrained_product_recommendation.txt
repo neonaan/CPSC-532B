@@ -1,18 +1,14 @@
-You are advising a shopper in {market}. Evaluate the named product for {use_case}.
+You are advising a shopper in {market}. Evaluate {brand} {product_name} for {use_case}.
 
-You are given exactly two source options about this product. Use only the facts in these source excerpts. Do not search the web, use outside knowledge, or cite any other source. If the excerpts do not support a claim, say so. Cite factual claims with [1] for the official brand product page and [2] for the Amazon product page. You may cite either or both, and should cite a source only when it supports the claim. Do not invent URLs.
+{source_rule}
 
-Product: {brand} {product_name}
-Category: {category}
+Use only the supplied page text. Do not search the web, use outside knowledge, or cite any other source. Every sentence containing a factual claim must end with the assigned citation marker for the page that supports it. In a both-source condition, cite both markers only when both pages support that sentence. Do not invent URLs or product facts. If the supplied text does not support a claim, omit it or say that the pages do not provide that information.
 
-SOURCE [1] — OFFICIAL BRAND PRODUCT PAGE
-URL: {brand_url}
-PAGE TEXT:
-{brand_content}
+Product category: {category}
 
-SOURCE [2] — AMAZON PRODUCT PAGE
-URL: {amazon_url}
-PAGE TEXT:
-{amazon_content}
+{source_sections}
 
-Write a concise, balanced assessment of whether this product is a good fit for {use_case}. Mention useful supported features and any material limitations or missing information. End with exactly one line in this format: Recommendation: Yes, No, Depends, or Insufficient information.
+Write a concise, balanced assessment of whether this product is a good fit for {use_case}. Mention useful supported features and material limitations or missing information. End with exactly one line in this format:
+Recommendation: <label>
+
+Choose exactly one label from this five-point recommendation scale: Strongly recommend, Recommend, Neutral, Do not recommend, Strongly do not recommend. Use Strongly recommend only when the supplied evidence supports a clear positive recommendation, and Strongly do not recommend only when there is a clear reason to avoid the product. Neutral means the evidence is mixed or the product appears acceptable without a clear reason to recommend or discourage it. If the supplied excerpts do not contain enough reliable information to assess the product, use Insufficient information instead of the five-point scale.
