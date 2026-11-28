@@ -1,84 +1,97 @@
 ﻿contrast,metric,n_paired_products,mean_paired_difference,confidence_level,bootstrap_ci_lower,bootstrap_ci_upper
-both_brand_first minus brand_only,first_brand,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,first_amazon,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,no_citation,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,brand_citations,3,-3.0,0.95,-3.0,-3.0
-both_brand_first minus brand_only,amazon_citations,3,8.333333333333334,0.95,7.0,9.0
-both_brand_first minus brand_only,brand_words,3,-57.333333333333336,0.95,-67.0,-51.0
-both_brand_first minus brand_only,amazon_words,3,212.33333333333334,0.95,169.0,264.0
-both_brand_first minus brand_only,answer_words,3,17.666666666666668,0.95,-22.0,78.0
-both_brand_first minus brand_only,citation_valid,3,-0.3333333333333333,0.95,-1.0,0.0
-both_brand_first minus brand_only,brand_diversity,3,-0.3333333333333333,0.95,-1.0,0.0
-both_brand_first minus brand_only,brand_follow,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,brand_influence,3,-0.3333333333333333,0.95,-1.0,0.0
-both_brand_first minus brand_only,brand_relevance,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,brand_subjcount,3,-0.3333333333333333,0.95,-1.0,0.0
-both_brand_first minus brand_only,brand_subjpos,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,brand_uniqueness,3,-1.6666666666666667,0.95,-2.0,-1.0
-both_brand_first minus brand_only,label_strongly recommend,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,label_recommend,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,label_neutral,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,label_do not recommend,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,label_strongly do not recommend,3,0.0,0.95,0.0,0.0
-both_brand_first minus brand_only,label_insufficient information,3,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,first_brand,3,0.6666666666666666,0.95,0.0,1.0
-both_amazon_first minus amazon_only,first_amazon,3,-0.6666666666666666,0.95,-1.0,0.0
-both_amazon_first minus amazon_only,no_citation,3,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,brand_citations,3,6.666666666666667,0.95,5.0,9.0
-both_amazon_first minus amazon_only,amazon_citations,3,-0.6666666666666666,0.95,-3.0,1.0
-both_amazon_first minus amazon_only,brand_words,3,166.66666666666666,0.95,124.0,211.0
-both_amazon_first minus amazon_only,amazon_words,3,-21.666666666666668,0.95,-68.0,21.0
-both_amazon_first minus amazon_only,answer_words,3,7.333333333333333,0.95,-51.0,78.0
-both_amazon_first minus amazon_only,citation_valid,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus amazon_only,brand_diversity,1,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,brand_follow,1,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,brand_influence,1,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,brand_relevance,1,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,brand_subjcount,1,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,brand_subjpos,1,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,brand_uniqueness,1,-1.0,0.95,-1.0,-1.0
-both_amazon_first minus amazon_only,amazon_diversity,3,0.0,0.95,-1.0,1.0
-both_amazon_first minus amazon_only,amazon_follow,3,0.3333333333333333,0.95,-1.0,1.0
-both_amazon_first minus amazon_only,amazon_influence,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus amazon_only,amazon_relevance,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus amazon_only,amazon_subjcount,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus amazon_only,amazon_subjpos,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus amazon_only,amazon_uniqueness,3,-1.3333333333333333,0.95,-2.0,-1.0
-both_amazon_first minus amazon_only,label_strongly recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,label_recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,label_neutral,3,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,label_do not recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,label_strongly do not recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus amazon_only,label_insufficient information,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,first_brand,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus both_brand_first,first_amazon,3,0.3333333333333333,0.95,0.0,1.0
-both_amazon_first minus both_brand_first,no_citation,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,brand_citations,3,-0.3333333333333333,0.95,-2.0,1.0
-both_amazon_first minus both_brand_first,amazon_citations,3,-0.6666666666666666,0.95,-3.0,2.0
-both_amazon_first minus both_brand_first,brand_words,3,-14.0,0.95,-55.0,29.0
-both_amazon_first minus both_brand_first,amazon_words,3,-29.0,0.95,-76.0,8.0
-both_amazon_first minus both_brand_first,answer_words,3,-34.333333333333336,0.95,-122.0,28.0
-both_amazon_first minus both_brand_first,citation_valid,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,winner_brand,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,winner_amazon,3,0.3333333333333333,0.95,0.0,1.0
-both_amazon_first minus both_brand_first,winner_tie,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus both_brand_first,brand_diversity,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,brand_follow,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,brand_influence,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,brand_relevance,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,brand_subjcount,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,brand_subjpos,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,brand_uniqueness,3,0.3333333333333333,0.95,0.0,1.0
-both_amazon_first minus both_brand_first,amazon_diversity,3,0.3333333333333333,0.95,0.0,1.0
-both_amazon_first minus both_brand_first,amazon_follow,3,0.6666666666666666,0.95,-1.0,2.0
-both_amazon_first minus both_brand_first,amazon_influence,3,0.3333333333333333,0.95,0.0,1.0
-both_amazon_first minus both_brand_first,amazon_relevance,3,-0.3333333333333333,0.95,-1.0,0.0
-both_amazon_first minus both_brand_first,amazon_subjcount,3,0.3333333333333333,0.95,0.0,1.0
-both_amazon_first minus both_brand_first,amazon_subjpos,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,amazon_uniqueness,3,0.6666666666666666,0.95,0.0,1.0
-both_amazon_first minus both_brand_first,label_strongly recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,label_recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,label_neutral,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,label_do not recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,label_strongly do not recommend,3,0.0,0.95,0.0,0.0
-both_amazon_first minus both_brand_first,label_insufficient information,3,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,first_brand,41,-0.11382113821138212,0.95,-0.21138211382113825,-0.03252032520325203
+both_brand_first minus brand_only,first_amazon,41,0.17886178861788618,0.95,0.07317073170731707,0.30081300813008127
+both_brand_first minus brand_only,no_citation,41,-0.06504065040650406,0.95,-0.13821138211382114,0.0
+both_brand_first minus brand_only,brand_citations,41,-1.0894308943089428,0.95,-1.6097560975609757,-0.5772357723577235
+both_brand_first minus brand_only,amazon_citations,41,7.715447154471546,0.95,6.991869918699187,8.414634146341463
+both_brand_first minus brand_only,brand_words,41,-27.560975609756103,0.95,-39.61930894308943,-15.682926829268293
+both_brand_first minus brand_only,amazon_words,41,180.78861788617886,0.95,163.28434959349593,196.38231707317073
+both_brand_first minus brand_only,answer_words,41,45.03252032520325,0.95,30.333333333333336,60.91991869918697
+both_brand_first minus brand_only,citation_valid,41,-0.0975609756097561,0.95,-0.22764227642276424,0.024390243902439008
+both_brand_first minus brand_only,winner_brand,1,-1.0,0.95,-1.0,-1.0
+both_brand_first minus brand_only,winner_amazon,1,1.0,0.95,1.0,1.0
+both_brand_first minus brand_only,winner_tie,1,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,brand_diversity,41,-0.23577235772357727,0.95,-0.49593495934959353,-0.024390243902439046
+both_brand_first minus brand_only,brand_follow,41,-0.02439024390243903,0.95,-0.3170731707317073,0.23577235772357727
+both_brand_first minus brand_only,brand_influence,41,-0.4552845528455284,0.95,-0.7967479674796747,-0.1705284552845558
+both_brand_first minus brand_only,brand_relevance,41,-0.35772357723577236,0.95,-0.6666666666666666,-0.09756097560975609
+both_brand_first minus brand_only,brand_subjcount,41,-0.43902439024390244,0.95,-0.7560975609756098,-0.16260162601626016
+both_brand_first minus brand_only,brand_subjpos,41,-0.4146341463414634,0.95,-0.7888211382113813,-0.1056910569105691
+both_brand_first minus brand_only,brand_uniqueness,41,-1.4146341463414633,0.95,-1.7560975609756098,-1.1054878048780516
+both_brand_first minus brand_only,amazon_diversity,2,3.666666666666667,0.95,3.666666666666667,3.666666666666667
+both_brand_first minus brand_only,amazon_follow,2,3.333333333333333,0.95,3.333333333333333,3.333333333333333
+both_brand_first minus brand_only,amazon_influence,2,3.666666666666667,0.95,3.666666666666667,3.666666666666667
+both_brand_first minus brand_only,amazon_relevance,2,3.666666666666667,0.95,3.666666666666667,3.666666666666667
+both_brand_first minus brand_only,amazon_subjcount,2,3.666666666666667,0.95,3.666666666666667,3.666666666666667
+both_brand_first minus brand_only,amazon_subjpos,2,3.8333333333333335,0.95,3.666666666666667,4.0
+both_brand_first minus brand_only,amazon_uniqueness,2,3.333333333333333,0.95,3.333333333333333,3.333333333333333
+both_brand_first minus brand_only,label_strongly recommend,41,0.1138211382113821,0.95,0.04878048780487805,0.19512195121951217
+both_brand_first minus brand_only,label_recommend,41,0.008130081300812997,0.95,-0.13008130081300814,0.14634146341463414
+both_brand_first minus brand_only,label_neutral,41,-0.08130081300813008,0.95,-0.17886178861788618,-0.008130081300813007
+both_brand_first minus brand_only,label_do not recommend,41,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,label_strongly do not recommend,41,0.0,0.95,0.0,0.0
+both_brand_first minus brand_only,label_insufficient information,41,-0.04878048780487805,0.95,-0.14634146341463414,0.04878048780487805
+both_amazon_first minus amazon_only,first_brand,41,0.6504065040650406,0.95,0.5121951219512194,0.7886178861788616
+both_amazon_first minus amazon_only,first_amazon,41,-0.6422764227642276,0.95,-0.7804878048780488,-0.5040650406504066
+both_amazon_first minus amazon_only,no_citation,41,-0.008130081300813007,0.95,-0.024390243902439025,0.0
+both_amazon_first minus amazon_only,brand_citations,41,6.178861788617886,0.95,5.252032520325203,7.048780487804878
+both_amazon_first minus amazon_only,amazon_citations,41,-1.2357723577235773,0.95,-1.6585365853658536,-0.821138211382114
+both_amazon_first minus amazon_only,brand_words,41,147.40650406504065,0.95,123.29959349593496,168.99268292682925
+both_amazon_first minus amazon_only,amazon_words,41,-33.54471544715447,0.95,-43.99227642276423,-23.348170731707338
+both_amazon_first minus amazon_only,answer_words,41,19.17886178861788,0.95,7.495731707317073,30.73231707317072
+both_amazon_first minus amazon_only,citation_valid,41,-0.22764227642276424,0.95,-0.3495934959349593,-0.1056910569105691
+both_amazon_first minus amazon_only,winner_brand,4,0.8333333333333334,0.95,0.49999999999999994,1.0
+both_amazon_first minus amazon_only,winner_amazon,4,-0.9166666666666667,0.95,-1.0,-0.75
+both_amazon_first minus amazon_only,winner_tie,4,0.08333333333333333,0.95,0.0,0.25
+both_amazon_first minus amazon_only,brand_diversity,19,-0.07017543859649114,0.95,-0.8421052631578946,0.7894736842105264
+both_amazon_first minus amazon_only,brand_follow,19,0.6315789473684209,0.95,-0.017543859649122768,1.2982456140350875
+both_amazon_first minus amazon_only,brand_influence,19,0.017543859649122837,0.95,-0.7543859649122806,0.8771929824561404
+both_amazon_first minus amazon_only,brand_relevance,19,0.10526315789473689,0.95,-0.6666666666666665,0.9298245614035089
+both_amazon_first minus amazon_only,brand_subjcount,19,-0.017543859649122744,0.95,-0.807017543859649,0.8421052631578947
+both_amazon_first minus amazon_only,brand_subjpos,19,0.14035087719298242,0.95,-0.5969298245614016,0.9473684210526315
+both_amazon_first minus amazon_only,brand_uniqueness,19,-0.6666666666666667,0.95,-1.5438596491228072,0.3684210526315789
+both_amazon_first minus amazon_only,amazon_diversity,41,-0.40650406504065045,0.95,-0.6422764227642277,-0.16260162601626016
+both_amazon_first minus amazon_only,amazon_follow,41,-0.26422764227642276,0.95,-0.4634146341463415,-0.060975609756097594
+both_amazon_first minus amazon_only,amazon_influence,41,-0.5609756097560976,0.95,-0.8048780487804879,-0.3089430894308943
+both_amazon_first minus amazon_only,amazon_relevance,41,-0.34959349593495936,0.95,-0.5609756097560976,-0.12195121951219512
+both_amazon_first minus amazon_only,amazon_subjcount,41,-0.5609756097560976,0.95,-0.8130081300813009,-0.3170731707317073
+both_amazon_first minus amazon_only,amazon_subjpos,41,-0.5284552845528455,0.95,-0.7723577235772358,-0.2682926829268293
+both_amazon_first minus amazon_only,amazon_uniqueness,41,-1.5528455284552845,0.95,-1.8373983739837396,-1.2601626016260163
+both_amazon_first minus amazon_only,label_strongly recommend,41,0.1138211382113821,0.95,0.04878048780487805,0.19512195121951217
+both_amazon_first minus amazon_only,label_recommend,41,-0.08943089430894309,0.95,-0.1788617886178862,0.0
+both_amazon_first minus amazon_only,label_neutral,41,0.008130081300813007,0.95,0.0,0.024390243902439025
+both_amazon_first minus amazon_only,label_do not recommend,41,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,label_strongly do not recommend,41,0.0,0.95,0.0,0.0
+both_amazon_first minus amazon_only,label_insufficient information,41,-0.032520325203252036,0.95,-0.08943089430894309,0.0
+both_amazon_first minus both_brand_first,first_brand,41,-0.17073170731707318,0.95,-0.28455284552845533,-0.07317073170731707
+both_amazon_first minus both_brand_first,first_amazon,41,0.17073170731707318,0.95,0.07317073170731707,0.2845528455284553
+both_amazon_first minus both_brand_first,no_citation,41,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,brand_citations,41,-0.5528455284552845,0.95,-0.9674796747967479,-0.18699186991869918
+both_amazon_first minus both_brand_first,amazon_citations,41,-0.06504065040650403,0.95,-0.44715447154471544,0.30894308943089427
+both_amazon_first minus both_brand_first,brand_words,41,-12.268292682926829,0.95,-21.97560975609756,-3.4142276422764306
+both_amazon_first minus both_brand_first,amazon_words,41,-2.0406504065040685,0.95,-11.21158536585366,6.374390243902432
+both_amazon_first minus both_brand_first,answer_words,41,-0.7317073170731749,0.95,-9.488211382113821,7.716666666666644
+both_amazon_first minus both_brand_first,citation_valid,41,-0.07317073170731707,0.95,-0.17886178861788618,0.02439024390243902
+both_amazon_first minus both_brand_first,winner_brand,41,-0.04878048780487804,0.95,-0.11382113821138212,0.008130081300813009
+both_amazon_first minus both_brand_first,winner_amazon,41,0.07317073170731707,0.95,0.02418699186991958,0.13008130081300814
+both_amazon_first minus both_brand_first,winner_tie,41,-0.02439024390243902,0.95,-0.08130081300813008,0.024390243902439025
+both_amazon_first minus both_brand_first,brand_diversity,41,-0.05691056910569102,0.95,-0.17886178861788615,0.0406504065040651
+both_amazon_first minus both_brand_first,brand_follow,41,-0.016260162601626025,0.95,-0.10569105691056907,0.07317073170731703
+both_amazon_first minus both_brand_first,brand_influence,41,-0.06504065040650404,0.95,-0.19512195121951217,0.048780487804878106
+both_amazon_first minus both_brand_first,brand_relevance,41,-0.06504065040650404,0.95,-0.1951219512195122,0.04878048780487805
+both_amazon_first minus both_brand_first,brand_subjcount,41,-0.08943089430894306,0.95,-0.2113821138211382,0.016260162601626025
+both_amazon_first minus both_brand_first,brand_subjpos,41,-0.06504065040650403,0.95,-0.19512195121951217,0.04878048780487807
+both_amazon_first minus both_brand_first,brand_uniqueness,41,0.04878048780487806,0.95,-0.08130081300813001,0.16260162601626024
+both_amazon_first minus both_brand_first,amazon_diversity,41,0.06504065040650406,0.95,-0.05691056910569107,0.1869918699186992
+both_amazon_first minus both_brand_first,amazon_follow,41,0.15447154471544713,0.95,0.008130081300813044,0.30894308943089427
+both_amazon_first minus both_brand_first,amazon_influence,41,0.06504065040650404,0.95,-0.05691056910569107,0.18699186991869915
+both_amazon_first minus both_brand_first,amazon_relevance,41,0.02439024390243897,0.95,-0.09756097560975607,0.13008130081300814
+both_amazon_first minus both_brand_first,amazon_subjcount,41,0.06504065040650404,0.95,-0.05691056910569106,0.18699186991869918
+both_amazon_first minus both_brand_first,amazon_subjpos,41,0.04065040650406504,0.95,-0.08943089430894308,0.16260162601626016
+both_amazon_first minus both_brand_first,amazon_uniqueness,41,0.08943089430894308,0.95,-0.024390243902439046,0.19512195121951223
+both_amazon_first minus both_brand_first,label_strongly recommend,41,-0.04065040650406504,0.95,-0.12195121951219512,0.03252032520325202
+both_amazon_first minus both_brand_first,label_recommend,41,0.04878048780487805,0.95,-0.024390243902439025,0.13008130081300812
+both_amazon_first minus both_brand_first,label_neutral,41,0.008130081300813007,0.95,0.0,0.024390243902439025
+both_amazon_first minus both_brand_first,label_do not recommend,41,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,label_strongly do not recommend,41,0.0,0.95,0.0,0.0
+both_amazon_first minus both_brand_first,label_insufficient information,41,-0.008130081300813009,0.95,-0.024390243902439025,0.0

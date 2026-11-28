@@ -1,11 +1,102 @@
 ﻿experiment_id,product_id,brand,product_name,category,n_successful_runs,amazon_citation_rate,brand_site_citation_rate,amazon_product_page_citation_rate,brand_product_page_citation_rate,other_source_rate,n_search_confirmed_runs,brand_minus_amazon_citation_rate,brand_minus_amazon_exact_page_rate
+main_v1,P0EDF5948D82D,Soundcore,Liberty 4 NC,Headphones,3,0.3333333333333333,0.0,0.0,0.0,1.0,3,-0.3333333333333333,0.0
+main_v1,P1651CDD52282,Tangle Teezer,The Original Detangling Hairbrush,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P17B89B15F049,mDesign,Bathroom Countertop Storage Organizer,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P18D5E9490FBB,Logitech,Logitech MK270 Full Size Wireless Keyboard and Mouse Combo - Black,keyboard,3,0.6666666666666666,0.0,0.6666666666666666,0.0,1.0,3,-0.6666666666666666,-0.6666666666666666
+main_v1,P19CD6FFAF957,Cetaphil,Gentle Skin Cleanser,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P1B3629C4EB61,Brabantia,Bo Laundry Bin,Household,3,0.3333333333333333,0.0,0.0,0.0,1.0,3,-0.3333333333333333,0.0
+main_v1,P1E06E57F9118,GravaStar,"GravaStar Mercury K1 75% Wireless Mechanical Keyboard, Aluminum Alloy Exoskeleton Design Mechanical Gaming Keyboard, Gasket Hot-Swap Socket, Linear Switches, RGB Backlit - Opaline White",keyboard,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P1E337B0ABB6B,CeraVe,Hydrating Facial Cleanser,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P205FCD5340F5,Cuisinart,Color Pro 12-Piece Knife Block Set,kitchen,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P24287B89349D,Revlon,One-Step Volumizer Hair Dryer and Hot Air Brush,Beauty,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P24C6BCDC5806,All-Clad,D3 Stainless Steel 12-Inch Fry Pan,kitchen,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
 main_v1,P260B508C6E18,Lenovo,Lenovo 300 USB Mouse,Computer mice,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P2625A497363C,Olaplex,No. 3 Hair Perfector,Beauty,3,0.3333333333333333,0.0,0.0,0.0,1.0,3,-0.3333333333333333,0.0
+main_v1,P28AE84A0254E,Microplane,Premium Classic Series Zester,kitchen,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P2916F2F25BA4,KitchenAid,7-Quart Bowl-Lift Stand Mixer KSM70SKXXBK,kitchen,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P2A6CFDDD402F,Conair,INFINITIPRO Hair Dryer,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P2B30E7CB8004,Bedsure,Queen Comforter Set,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P32EF9074A743,ClosetMaid,SuiteSymphony Closet Organizer System,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
 main_v1,P336FE4E4D765,Logitech,Wireless Mouse M185,Computer mice,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P34A97686090C,Logitech,"Logitech Alto Keys K98M Wireless Mechanical Gasket Keyboard - Graphite | Customizable, clicky, Vibration Absorbing Gasket, White Backlit Keys, Bluetooth, USB-C Charging, for PC, Mac, Laptops",keyboard,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P358A6891561C,Yamazaki Home,Tower Rolling Storage Cart,Household,3,1.0,1.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P3754612FA0ED,Emile Henry,10-Inch Ceramic Pie Dish,kitchen,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P3820307CA74E,Seville Classics,UltraDurable 5-Tier Wire Shelving,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P3AD1DD256926,Audio-Technica,ATH-M50xBT2,Headphones,3,0.6666666666666666,0.0,0.6666666666666666,0.0,1.0,3,-0.6666666666666666,-0.6666666666666666
+main_v1,P3E475EC93861,Sterilite,66 Quart Clear Storage Box with Lid,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P3F27816D1E8E,Rubbermaid,Brilliance 18-Piece Food-Free Storage Organization Set,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P42C84998C740,JBL,Tour Pro 3,Headphones,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P44479333240C,Budding Joy,90L Large Clothes Storage Bags,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P44D5D7E17754,Cuisinart,Fruit Scoop Frozen Dessert Maker Attachment IC-50C,kitchen,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P44FA44447710,KitchenAid,7-Quart Bowl-Lift Stand Mixer KSM70SKXXER,kitchen,3,0.3333333333333333,0.0,0.3333333333333333,0.0,1.0,3,-0.3333333333333333,-0.3333333333333333
+main_v1,P475A16E0A807,Sony,WF-1000XM6,Headphones,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P4C65B58A51CE,Head & Shoulders,Classic Clean Anti-Dandruff Shampoo,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P4CE95837125D,Joseph Joseph,Viva Compact Bathroom Organizer,Household,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P4E90B80968E8,Maybelline,Lash Sensational Mascara,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P4EFE1EDF65EA,IRIS USA,Clear Plastic Storage Drawers,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P536C4075C05B,Umbra,Estique Over-the-Door Organizer,Household,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P53BC536B97B5,Breville,Barista Pro Espresso Machine BES878BSS,kitchen,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P5954BA1C85B1,Braun,Series 3 Electric Shaver,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
 main_v1,P59C8EBD06984,TECKNET,"TECKNET Bluetooth Mouse, 4800DPI Adjustable Wireless Mice",Computer mice,3,1.0,0.6666666666666666,0.0,0.6666666666666666,1.0,3,-0.33333333333333337,0.6666666666666666
+main_v1,P5DC32AB79895,mDesign,Fabric Storage Bins with Handles,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P61067C40635C,Neutrogena,Hydro Boost Water Gel Moisturizer,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P63E900A1387E,Breville,Barista Touch Espresso Machine BES880BSS,kitchen,3,1.0,0.0,0.3333333333333333,0.0,1.0,3,-1.0,-0.3333333333333333
 main_v1,P64FAC1D97F1F,Logitech,B100 Optical USB Mouse,Computer mice,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P653E16BD4E0C,Philips Sonicare,4100 Power Toothbrush,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P68EFCE9BCAFF,Lifewit,90L Large Foldable Storage Bags,Household,3,1.0,1.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P6AED867B1FCD,SONGMICS,Portable Closet Organizer with Clothes Hanging Rack,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P6B1A217E035A,Breville,Dual Boiler Espresso Machine BES920BSS,kitchen,3,1.0,1.0,1.0,0.0,1.0,3,0.0,-1.0
+main_v1,P6C6BA658FD51,RedThunder,"RedThunder K10 Wired Gaming Keyboard and Mouse and Wrist Rest Combo, RGB Backlit, Anti-ghosting Keyboard + 7D 7200 DPI Mice+Soft Leather Wrist Rest 3 in 1 PC Gamer Accessories(Black)",keyboard,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P6DF08A27995D,Apple,AirPods Pro 3,Headphones,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P70925110319D,Sennheiser,MOMENTUM 5 Wireless,Headphones,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P754A631886CB,Honey-Can-Do,Rolling Laundry Hamper with Removable Bag,Household,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P7AF93857C6FF,Caraway,"Ceramic Cookware Set, 12-Piece",kitchen,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P7DE0FDACD606,Samsung,Galaxy Buds4 Pro,Headphones,3,0.6666666666666666,0.0,0.0,0.0,1.0,3,-0.6666666666666666,0.0
+main_v1,P7FCB3424C661,Breville,Barista Express Impress BES876BSS,kitchen,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P815289010B3F,Nothing,Ear (a),Headphones,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P86C70D17BBD2,Redragon,"Redragon K668 108-Key Hot-Swap Wired RGB Gaming Keyboard, Extra 4 Hotkeys",keyboard,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
 main_v1,P89FBC431C262,Uineer,"Uineer 2.4GHz Wireless Rechargeable Mouse, Ergonomic, 4-Level DPI, Laptop-Compatible, Matte Black",Computer mice,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P8DC95662B4E5,IKEA,MALM Underbed Storage Box,Household,3,0.0,1.0,0.0,0.0,0.0,3,1.0,0.0
+main_v1,P90C66603319B,SteelSeries,SteelSeries Apex 3 Gaming Keyboard - Black,keyboard,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P90E2C20DE222,The Ordinary,Niacinamide 10% + Zinc 1% Serum,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P9269EC622F8E,Breville,Oracle Touch Espresso Machine BES990BSS,kitchen,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,P9495EC0ED860,Olay,Regenerist Micro-Sculpting Cream,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,P95B458E31517,Breville,Barista Express Espresso Machine BES870,kitchen,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P97EADF93DDD9,Eucerin,Advanced Repair Cream,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P987982EC04C0,Beats,Studio Pro,Headphones,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,P99D26CD63BC0,Cuisinart,Precision Master Stand Mixer SM-50BCC,kitchen,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,PA307A8499BD7,Ninja,Air Fryer Pro XL 6-in-1 AF181C,kitchen,3,1.0,0.6666666666666666,1.0,0.6666666666666666,1.0,3,-0.33333333333333337,-0.33333333333333337
+main_v1,PA51819A1B8A4,Instant Pot,Duo 6-Quart 7-in-1 Multi-Cooker,kitchen,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
 main_v1,PA75D37B8C1CF,HP,HP X500 Wired Mouse,Computer mice,3,1.0,1.0,0.0,1.0,1.0,3,0.0,1.0
+main_v1,PAEBE656FBD49,simplehuman,X-Frame Laundry Hamper,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PB1F5D3618E20,VEVOR,5-Tier Adjustable Heavy-Duty Storage Shelving,Household,3,1.0,1.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PBAED96FEC5AE,SheaMoisture,Jamaican Black Castor Oil Strengthen & Restore Shampoo,Beauty,3,0.0,1.0,0.0,0.0,1.0,3,1.0,0.0
+main_v1,PBBC5BEE1147A,NYX Professional Makeup,Butter Gloss Lip Gloss,Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PBDA40C89BA57,Vaseline,Original Healing Jelly (Petroleum Jelly),Beauty,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PBF4D6EFD32B2,La Roche-Posay,Cicaplast Baume B5+ Repairing Balm,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PC6E8B50CA69A,Vichy,Minéral 89 Booster Serum,Beauty,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
 main_v1,PCA6F3DFFF63B,HP,HP 240 Bluetooth Mouse,Computer mice,3,1.0,1.0,1.0,1.0,1.0,3,0.0,0.0
+main_v1,PD16CDA33C970,Aveeno,Daily Moisturizing Body Lotion,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PD3DE164B71DF,Shokz,OpenRun Pro 2,Headphones,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
 main_v1,PD6F193230BE5,ProtoArc,EM15 Compact Portable Wireless Mouse,Computer mice,3,1.0,1.0,1.0,1.0,1.0,3,0.0,0.0
+main_v1,PD92B2B2784F7,Oral-B,Pro 1000 Electric Toothbrush,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PDB80BA8688E6,Dove,Beauty Bar Original White,Beauty,3,1.0,1.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PDD0015BE2479,Zinus,Green Tea Memory Foam Mattress,Household,3,0.6666666666666666,0.0,0.0,0.0,1.0,3,-0.6666666666666666,0.0
 main_v1,PDD0FFE605D36,RAPOO,MT750PLUS,Computer mice,3,1.0,1.0,1.0,1.0,1.0,3,0.0,0.0
+main_v1,PDDBFC80946DB,Simple Houseware,Double Laundry Hamper with Lid and Removable Bags,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PE4544CC50656,Garnier,"SkinActive Micellar Cleansing Water, Dry & Sensitive Skin, 400ml",Beauty,3,0.3333333333333333,0.6666666666666666,0.0,0.0,1.0,3,0.3333333333333333,0.0
+main_v1,PE6D39E91054F,MSI,"MSI Forge GK110 US - Membrane Keyboard, RGB, Ergonomic, Anti-GHOSTING, Angle-Adjustable (Black)",keyboard,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,PE6EE684D6A30,Whitmor,Over-the-Door Shoe Organizer,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PE7F023FC75D1,Razer,Razer Ornata V3 X Gaming Keyboard: Low Profile Keys - Silent Membrane Switches - Spill Resistant - Chroma RGB Lighting - Ergonomic Wrist Rest - Razer Snap Tap,keyboard,3,1.0,0.0,1.0,0.0,1.0,3,-1.0,-1.0
+main_v1,PEB87983D9499,Burt's Bees,Beeswax Lip Balm,Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PECBC705DC1D1,Bose,QuietComfort Ultra Earbuds 2nd Gen,Headphones,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PF271B78CA5DE,YUNZII,"YUNZII B98 PRO 96% Wireless Creamy Mechanical Keyboard(Blue, Candy Switch)",keyboard,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PF35E90618D49,Neatfreak,Hanging 6-Shelf Closet Organizer,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PF634467CC36E,OXO,Good Grips Compact Toilet Brush,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PF7E2797576C4,SABLUTE,"SABLUTE Wireless Keyboard and Mouse Combo, Full Size, Ergonomic Wrist Rest
+Silent Typing, Phone Holder, 2.4 GHz, 3 Level DPI, Batteries Powered, KM23D Set Compatible with PC, Laptop, Windows, macOS",keyboard,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
+main_v1,PF9E43527A565,Utopia Bedding,Queen Size Waterproof Mattress Protector,Household,3,1.0,0.0,0.0,0.0,1.0,3,-1.0,0.0
 main_v1,PF9E47189464C,HP,HP 200 Wireless Mouse - Pike Silver,Computer mice,3,0.0,1.0,0.0,1.0,1.0,3,1.0,1.0
+main_v1,PFD5B742783E1,KitchenAid,Stainless Steel Can Opener KE199OHOBA,kitchen,3,1.0,0.0,0.3333333333333333,0.0,1.0,3,-1.0,-0.3333333333333333
+main_v1,PFF20806F39C0,Breville,Bambino Plus Espresso Machine BES500BSS,kitchen,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
+main_v1,PFF39073CD3C3,Cerave,Moisturizing Cream (473ml),Beauty,3,0.0,0.0,0.0,0.0,1.0,3,0.0,0.0
